@@ -6,37 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Central Massachusetts Events
 BEGIN:VEVENT
 SUMMARY:MicroNet Template
-DTSTART:20261129T093000
-DTEND:20261129T113000
-DTSTAMP:20261129T194845Z
-UID:5c1bce9c7cef72e4ee621014bfbfbc@central-massachusetts-events
-DESCRIPTION:Meditación para la Reducción del Estrés en Español (Spanis
- h Session)\n\nSource: Worcester Regional Chamber of Commerce\nEvent page: 
- https://business.worcesterchamber.org/events/details/meditación-para-la-r
- educción-del-estrés-en-español-spanish-session-11-29-2026-15907
-LOCATION:RE LOCATED Worcester Regional Chamber of Commerce 311 Main Street
- \, Suite 200 Worcester\, MA 01608
-URL:https://business.worcesterchamber.org/events/details/meditación-para-
- la-reducción-del-estrés-en-español-spanish-session-11-29-2026-15907
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MicroNet Template
-DTSTART:20261130T080000
-DTEND:20261130T100000
-DTSTAMP:20261129T194845Z
-UID:dca41bfe89a824a2509985af13c9ae@central-massachusetts-events
-DESCRIPTION:holiday\, Auburn\, community\, contest\n\nSource: Worcester Re
- gional Chamber of Commerce\nEvent page: https://business.worcesterchamber.
- org/events/details/deck-the-halls-community-tree-decorating-contest-24086
-LOCATION:00 PM EST Location Goddard Park at Drury Square Auburn\, MA 01501
-URL:https://business.worcesterchamber.org/events/details/deck-the-halls-co
- mmunity-tree-decorating-contest-24086
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MicroNet Template
 DTSTART:20261201T171500
 DTEND:20261201T191500
-DTSTAMP:20261129T194845Z
+DTSTAMP:20261201T003542Z
 UID:58e161478ce365fab2bbed8c97946f@central-massachusetts-events
 DESCRIPTION:meditation\, breathwork\, mantra\n\nSource: Worcester Regional
   Chamber of Commerce\nEvent page: https://business.worcesterchamber.org/ev
@@ -50,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:MicroNet Template
 DTSTART:20261202T090000
 DTEND:20261202T110000
-DTSTAMP:20261129T194845Z
+DTSTAMP:20261201T003542Z
 UID:d1ced6a8b9eadfdb6b42ca3cd96a3a@central-massachusetts-events
 DESCRIPTION:Exclusive Event for Banking Leaders - Limited to 20 Registrati
  ons! Seminar Speaker: Nathaniel White-Joyal President Scout Digital Nathan
@@ -70,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:MicroNet Template
 DTSTART:20261203T100000
 DTEND:20261203T120000
-DTSTAMP:20261129T194845Z
+DTSTAMP:20261201T003542Z
 UID:846df0a3c4645585e3808b29f25759@central-massachusetts-events
 DESCRIPTION:In Partnership with Worcester Public Schools Better Feedback G
  ets Better Results How to maximize a new hire s chance to succeed!\n\nSour
@@ -86,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:Worcester Police Department Information Session
 DTSTART:20261203T180000
 DTEND:20261202T180000
-DTSTAMP:20261129T194845Z
+DTSTAMP:20261201T003542Z
 UID:3e97eb6ef2b2a900ab4d0123cc9ef9@central-massachusetts-events
 DESCRIPTION:Source: City of Worcester Special Events\nEvent page: https://
  www.worcesterma.gov/calendar/worcester-police-department-information-sessi
@@ -100,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:Festival of Lights
 DTSTART:20261204T163000
 DTEND:20261204T210000
-DTSTAMP:20261129T194845Z
+DTSTAMP:20261201T003542Z
 UID:2e5d6003fe61c9dbfea18b5ea1108e@central-massachusetts-events
 DESCRIPTION:Source: City of Worcester Special Events\nEvent page: https://
  www.worcesterma.gov/calendar/festival-lights
@@ -109,18 +81,33 @@ URL:https://www.worcesterma.gov/calendar/festival-lights
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MicroNet Template
-DTSTART:20261204T083000
-DTEND:20261204T103000
-DTSTAMP:20261129T194845Z
+DTSTART:20261204T113000
+DTEND:20261204T133000
+DTSTAMP:20261201T003542Z
 UID:2022e9642fcdc7b56272a113b3cb83@central-massachusetts-events
-DESCRIPTION:Join David Hill for the Customer Conversion Blueprint Workshop
-  in Worcester on December 4 and 11. Build a practical system for sales\, m
- arketing\, and follow-up to turn more leads into customers.\n\nSource: Wor
- cester Regional Chamber of Commerce\nEvent page: https://business.worceste
- rchamber.org/events/details/customer-conversion-blueprint-workshop-24095
+DESCRIPTION:annual meeting\, business meeting\n\nSource: Worcester Regiona
+ l Chamber of Commerce\nEvent page: https://business.worcesterchamber.org/e
+ vents/details/151st-annual-meeting-december-4-2026-21324
 LOCATION:RE LOCATED Worcester Regional Chamber of Commerce 311 Main Street
  \, Suite 200 Worcester\, MA 01608
-URL:https://business.worcesterchamber.org/events/details/customer-conversi
- on-blueprint-workshop-24095
+URL:https://business.worcesterchamber.org/events/details/151st-annual-meet
+ ing-december-4-2026-21324
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MicroNet Template
+DTSTART:20261205T080000
+DTEND:20261205T100000
+DTSTAMP:20261201T003542Z
+UID:2f3c8b59c30d6ea79d4a1fc6f70ed6@central-massachusetts-events
+DESCRIPTION:Join Jingle Bell Run this holiday season to support the nearly
+  60 million adults and children living in the US with Arthritis. Run\, wal
+ k\, or jingle your way across the finish line to support the Arthritis Fou
+ ndation in raising funds and awareness for arthritis.\n\nSource: Worcester
+  Regional Chamber of Commerce\nEvent page: https://business.worcesterchamb
+ er.org/events/details/jingle-bell-run-central-ma-24032
+LOCATION:00 PM EST Saturday\, December 5\, 2026 8:00 AM- 12:00 PM Location
+  The White Room\, Lower Level 138 Green St\, Worcester\, MA 01604
+URL:https://business.worcesterchamber.org/events/details/jingle-bell-run-c
+ entral-ma-24032
 END:VEVENT
 END:VCALENDAR
