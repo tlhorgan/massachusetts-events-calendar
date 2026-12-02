@@ -6,23 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Central Massachusetts Events
 BEGIN:VEVENT
 SUMMARY:MicroNet Template
-DTSTART:20261201T171500
-DTEND:20261201T191500
-DTSTAMP:20261201T003542Z
-UID:58e161478ce365fab2bbed8c97946f@central-massachusetts-events
-DESCRIPTION:meditation\, breathwork\, mantra\n\nSource: Worcester Regional
-  Chamber of Commerce\nEvent page: https://business.worcesterchamber.org/ev
- ents/details/inner-harmony-breath-and-mantra-12-01-2026-23665
-LOCATION:RE LOCATED Worcester Regional Chamber of Commerce 311 Main Street
- \, Suite 200 Worcester\, MA 01608
-URL:https://business.worcesterchamber.org/events/details/inner-harmony-bre
- ath-and-mantra-12-01-2026-23665
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MicroNet Template
 DTSTART:20261202T090000
 DTEND:20261202T110000
-DTSTAMP:20261201T003542Z
+DTSTAMP:20261202T094142Z
 UID:d1ced6a8b9eadfdb6b42ca3cd96a3a@central-massachusetts-events
 DESCRIPTION:Exclusive Event for Banking Leaders - Limited to 20 Registrati
  ons! Seminar Speaker: Nathaniel White-Joyal President Scout Digital Nathan
@@ -30,19 +16,19 @@ DESCRIPTION:Exclusive Event for Banking Leaders - Limited to 20 Registrati
   that drives measurable growth for direct-to-consumer brands and financial
   institutions. Nathaniel has helpe...\n\nSource: Worcester Regional Chambe
  r of Commerce\nEvent page: https://business.worcesterchamber.org/events/de
- tails/seminar-series-the-science-of-bank-growth-how-synchrony-bank-turns-d
- ata-into-customers-and-revenue-24042
+ tails/cxl-seminar-series-the-science-of-bank-growth-how-synchrony-bank-tur
+ ns-data-into-customers-and-revenue-24042
 LOCATION:RE LOCATED Worcester Regional Chamber of Commerce 311 Main Street
  \, Suite 200 Worcester\, MA 01608
-URL:https://business.worcesterchamber.org/events/details/seminar-series-th
- e-science-of-bank-growth-how-synchrony-bank-turns-data-into-customers-and-
- revenue-24042
+URL:https://business.worcesterchamber.org/events/details/cxl-seminar-serie
+ s-the-science-of-bank-growth-how-synchrony-bank-turns-data-into-customers-
+ and-revenue-24042
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MicroNet Template
 DTSTART:20261203T100000
 DTEND:20261203T120000
-DTSTAMP:20261201T003542Z
+DTSTAMP:20261202T094142Z
 UID:846df0a3c4645585e3808b29f25759@central-massachusetts-events
 DESCRIPTION:In Partnership with Worcester Public Schools Better Feedback G
  ets Better Results How to maximize a new hire s chance to succeed!\n\nSour
@@ -58,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:Worcester Police Department Information Session
 DTSTART:20261203T180000
 DTEND:20261202T180000
-DTSTAMP:20261201T003542Z
+DTSTAMP:20261202T094142Z
 UID:3e97eb6ef2b2a900ab4d0123cc9ef9@central-massachusetts-events
 DESCRIPTION:Source: City of Worcester Special Events\nEvent page: https://
  www.worcesterma.gov/calendar/worcester-police-department-information-sessi
@@ -72,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:Festival of Lights
 DTSTART:20261204T163000
 DTEND:20261204T210000
-DTSTAMP:20261201T003542Z
+DTSTAMP:20261202T094142Z
 UID:2e5d6003fe61c9dbfea18b5ea1108e@central-massachusetts-events
 DESCRIPTION:Source: City of Worcester Special Events\nEvent page: https://
  www.worcesterma.gov/calendar/festival-lights
@@ -83,7 +69,7 @@ BEGIN:VEVENT
 SUMMARY:MicroNet Template
 DTSTART:20261204T113000
 DTEND:20261204T133000
-DTSTAMP:20261201T003542Z
+DTSTAMP:20261202T094142Z
 UID:2022e9642fcdc7b56272a113b3cb83@central-massachusetts-events
 DESCRIPTION:annual meeting\, business meeting\n\nSource: Worcester Regiona
  l Chamber of Commerce\nEvent page: https://business.worcesterchamber.org/e
@@ -95,19 +81,20 @@ URL:https://business.worcesterchamber.org/events/details/151st-annual-meet
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MicroNet Template
-DTSTART:20261205T080000
-DTEND:20261205T100000
-DTSTAMP:20261201T003542Z
-UID:2f3c8b59c30d6ea79d4a1fc6f70ed6@central-massachusetts-events
-DESCRIPTION:Join Jingle Bell Run this holiday season to support the nearly
-  60 million adults and children living in the US with Arthritis. Run\, wal
- k\, or jingle your way across the finish line to support the Arthritis Fou
- ndation in raising funds and awareness for arthritis.\n\nSource: Worcester
-  Regional Chamber of Commerce\nEvent page: https://business.worcesterchamb
- er.org/events/details/jingle-bell-run-central-ma-24032
-LOCATION:00 PM EST Saturday\, December 5\, 2026 8:00 AM- 12:00 PM Location
-  The White Room\, Lower Level 138 Green St\, Worcester\, MA 01604
-URL:https://business.worcesterchamber.org/events/details/jingle-bell-run-c
- entral-ma-24032
+DTSTART:20261205T000000
+DTEND:20261205T020000
+DTSTAMP:20261202T094142Z
+UID:82d94ddb54fcc1d9396a0b74aa06bb@central-massachusetts-events
+DESCRIPTION:Frosty Festival 2026December 5 & 6\, 2026 @ 10:00 am – 5:00 
+ pm Join us for a winter festival that will light up your holiday season! G
+ lide into winter magic with our Sock Skating rink at the museum! Slip\, sl
+ ide\, and spin on a super-slick synthetic-ice surface — no blades or col
+ d required. This rink gives you a real ...\n\nSource: Worcester Regional C
+ hamber of Commerce\nEvent page: https://business.worcesterchamber.org/even
+ ts/details/frosty-festival-12-05-2026-24125
+LOCATION:RE LOCATED Worcester Regional Chamber of Commerce 311 Main Street
+ \, Suite 200 Worcester\, MA 01608
+URL:https://business.worcesterchamber.org/events/details/frosty-festival-1
+ 2-05-2026-24125
 END:VEVENT
 END:VCALENDAR
