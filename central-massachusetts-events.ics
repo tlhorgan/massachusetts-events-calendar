@@ -5,96 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Central Massachusetts Events
 BEGIN:VEVENT
-SUMMARY:MicroNet Template
-DTSTART:20261202T090000
-DTEND:20261202T110000
-DTSTAMP:20261202T094142Z
-UID:d1ced6a8b9eadfdb6b42ca3cd96a3a@central-massachusetts-events
-DESCRIPTION:Exclusive Event for Banking Leaders - Limited to 20 Registrati
- ons! Seminar Speaker: Nathaniel White-Joyal President Scout Digital Nathan
- iel White-Joyal is President of Scout Digital\, a revenue marketing agency
-  that drives measurable growth for direct-to-consumer brands and financial
-  institutions. Nathaniel has helpe...\n\nSource: Worcester Regional Chambe
- r of Commerce\nEvent page: https://business.worcesterchamber.org/events/de
- tails/cxl-seminar-series-the-science-of-bank-growth-how-synchrony-bank-tur
- ns-data-into-customers-and-revenue-24042
-LOCATION:RE LOCATED Worcester Regional Chamber of Commerce 311 Main Street
- \, Suite 200 Worcester\, MA 01608
-URL:https://business.worcesterchamber.org/events/details/cxl-seminar-serie
- s-the-science-of-bank-growth-how-synchrony-bank-turns-data-into-customers-
- and-revenue-24042
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MicroNet Template
-DTSTART:20261203T100000
-DTEND:20261203T120000
-DTSTAMP:20261202T094142Z
-UID:846df0a3c4645585e3808b29f25759@central-massachusetts-events
-DESCRIPTION:In Partnership with Worcester Public Schools Better Feedback G
- ets Better Results How to maximize a new hire s chance to succeed!\n\nSour
- ce: Worcester Regional Chamber of Commerce\nEvent page: https://business.w
- orcesterchamber.org/events/details/emerging-workforce-forum-better-feedbac
- k-gets-better-results-24083
-LOCATION:30 AM EST Location Doherty Memorial High School 299 Highland St\,
-  Worcester\, MA 01602
-URL:https://business.worcesterchamber.org/events/details/emerging-workforc
- e-forum-better-feedback-gets-better-results-24083
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Worcester Police Department Information Session
-DTSTART:20261203T180000
-DTEND:20261202T180000
-DTSTAMP:20261202T094142Z
-UID:3e97eb6ef2b2a900ab4d0123cc9ef9@central-massachusetts-events
-DESCRIPTION:Source: City of Worcester Special Events\nEvent page: https://
- www.worcesterma.gov/calendar/worcester-police-department-information-sessi
- on
-LOCATION:Worcester Police Department Training Center\, 9-11 Lincoln Square
-  - Map It
-URL:https://www.worcesterma.gov/calendar/worcester-police-department-infor
- mation-session
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Festival of Lights
 DTSTART:20261204T163000
 DTEND:20261204T210000
-DTSTAMP:20261202T094142Z
+DTSTAMP:20261203T140718Z
 UID:2e5d6003fe61c9dbfea18b5ea1108e@central-massachusetts-events
 DESCRIPTION:Source: City of Worcester Special Events\nEvent page: https://
  www.worcesterma.gov/calendar/festival-lights
 LOCATION:Worcester Common Oval\, 455 Main Street - Map It
 URL:https://www.worcesterma.gov/calendar/festival-lights
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MicroNet Template
-DTSTART:20261204T113000
-DTEND:20261204T133000
-DTSTAMP:20261202T094142Z
-UID:2022e9642fcdc7b56272a113b3cb83@central-massachusetts-events
-DESCRIPTION:annual meeting\, business meeting\n\nSource: Worcester Regiona
- l Chamber of Commerce\nEvent page: https://business.worcesterchamber.org/e
- vents/details/151st-annual-meeting-december-4-2026-21324
-LOCATION:RE LOCATED Worcester Regional Chamber of Commerce 311 Main Street
- \, Suite 200 Worcester\, MA 01608
-URL:https://business.worcesterchamber.org/events/details/151st-annual-meet
- ing-december-4-2026-21324
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MicroNet Template
-DTSTART:20261205T000000
-DTEND:20261205T020000
-DTSTAMP:20261202T094142Z
-UID:82d94ddb54fcc1d9396a0b74aa06bb@central-massachusetts-events
-DESCRIPTION:Frosty Festival 2026December 5 & 6\, 2026 @ 10:00 am – 5:00 
- pm Join us for a winter festival that will light up your holiday season! G
- lide into winter magic with our Sock Skating rink at the museum! Slip\, sl
- ide\, and spin on a super-slick synthetic-ice surface — no blades or col
- d required. This rink gives you a real ...\n\nSource: Worcester Regional C
- hamber of Commerce\nEvent page: https://business.worcesterchamber.org/even
- ts/details/frosty-festival-12-05-2026-24125
-LOCATION:RE LOCATED Worcester Regional Chamber of Commerce 311 Main Street
- \, Suite 200 Worcester\, MA 01608
-URL:https://business.worcesterchamber.org/events/details/frosty-festival-1
- 2-05-2026-24125
 END:VEVENT
 END:VCALENDAR
