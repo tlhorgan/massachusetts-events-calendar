@@ -5,23 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Worcester Colleges Events
 BEGIN:VEVENT
-SUMMARY:El Buen Samaritano - Food Pantry Volunteers
-DTSTART:20261225T150000
-DTEND:20261225T170000
-DTSTAMP:20261225T180643Z
-UID:dc350898e2ffefeeab1aed11cb6083@worcester-colleges
-DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
- distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405400\n
- \nSource: Worcester Polytechnic Institute\nEvent page: https://mywpi.wpi.e
- du/rsvp?id=405400
-LOCATION:Sign in to download the location
-URL:https://mywpi.wpi.edu/rsvp?id=405400
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20261226T210000
 DTEND:20261226T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:aaff981fe379822a99ee7450265b98@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -35,7 +22,7 @@ SUMMARY:Holy Cross Men's Ice Hockey at Massachusetts-Lowell - Exhibition G
  ame
 DTSTART:20261228T190000
 DTEND:20261228T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c04c45acecf86ad10a2d34d8cb6d44@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey at Massachusetts-Lowell - Exhibiti
  on Game Tickets: https://tsongascenter.evenue.net/event/RH26/RH26GM13 --- 
@@ -50,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Final grades for Fall 2026 due in Registrar’s Office
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:911137dfc58739994632c465ad0cb2@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/final-grades-for-fall-2026-due-in-registrars-office/
@@ -64,7 +51,7 @@ SUMMARY:Holy Cross Men's Basketball vs Army West Point - Crusader New Year
  's Eve | Kids Cheer Free
 DTSTART:20261230T190000
 DTEND:20261230T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:311597f1ef8b484269c6221b1f6c03@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Army West Point - Crusader New 
  Year's Eve | Kids Cheer Free Streaming Video: https://www.espn.com/watch/ 
@@ -81,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball at Army West Point
 DTSTART:20261230T230000
 DTEND:20261231T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:75a636ded766d3a1947ef0dc4d7c23@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball at Army West Point Streaming Vid
  eo: https://www.espn.com/watch/schedule Tickets: https://goarmywestpoint.e
@@ -96,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270101T150000
 DTEND:20270101T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7056790657828fa7698d96f7cd5de6@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405401\n
@@ -109,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball at American
 DTSTART:20270102T190000
 DTEND:20270102T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:4de7c4a6e63bec3ade9adef943fca7@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball at American Streaming Video: https
  ://www.espn.com/watch/ Tickets: https://aueaglestickets.universitytickets.
@@ -125,7 +112,7 @@ SUMMARY:Holy Cross Men's Ice Hockey vs Maryville - Exhibition Game / Centr
  al Mass Day / Kids Cheer Free
 DTSTART:20270103T230000
 DTEND:20270104T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d895e47fefa75e4d641baa46d16aef@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey vs Maryville - Exhibition Game / C
  entral Mass Day / Kids Cheer Free Streaming Video: https://www.flohockey.t
@@ -142,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball at Navy
 DTSTART:20270106T230000
 DTEND:20270107T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3989694540d2e35a78b8e19b2ab129@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball at Navy Streaming Video: https:/
  /www.espn.com/watch/schedule --- Event Details: https://myhc.holycross.edu
@@ -157,7 +144,7 @@ SUMMARY:Holy Cross Men's Basketball vs Navy - Military Appreciation | Kids
   Cheer Free
 DTSTART:20270107T000000
 DTEND:20270107T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5d4066eaaabcc2e2e84975ef9cc6f0@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Navy - Military Appreciation | 
  Kids Cheer Free Streaming Video: https://www.espn.com/watch/ Tickets: http
@@ -174,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270108T150000
 DTEND:20270108T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:cf71e92df52bceae3f316af206c6c1@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405402\n
@@ -187,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Ice Hockey at Boston College
 DTSTART:20270108T230000
 DTEND:20270109T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:399799c262ac9944d36bef7a15bed8@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey at Boston College TV: ESPN+ Stre
  aming Video: https://www.espn.com/watch/schedule --- Event Details: https:
@@ -201,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Physician Assistant White Coat Ceremony
 DTSTART:20270108T170000
 DTEND:20270108T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d73ba853a0025c7fd93981bdb1be7e@worcester-colleges
 DESCRIPTION:The incoming cohort of physician assistant students will parta
  ke in the Physician Assistant White Coat Ceremony on January 8\, 2027\, at
@@ -219,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270109T210000
 DTEND:20270109T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:915f0c2728710c28d15733555bad10@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -232,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball at Loyola (Md.)
 DTSTART:20270109T190000
 DTEND:20270109T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:940f9b3874ec171e3a9c68ce095ea2@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball at Loyola (Md.) Streaming Video: h
  ttps://www.espn.com/watch/ --- Event Details: https://myhc.holycross.edu/r
@@ -246,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Ice Hockey at Canisius
 DTSTART:20270109T050000
 DTEND:20270110T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d230add082d70143b2f51e8224afaf@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey at Canisius --- Event Details: htt
  ps://myhc.holycross.edu/rsvp?id=2151952\n\nSource: College of the Holy Cro
@@ -259,7 +246,7 @@ BEGIN:VEVENT
 SUMMARY:Leadership Day: Events Office 1
 DTSTART:20270112T160000
 DTEND:20270112T164500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:0deaefcb438315826543bfba5d882c@worcester-colleges
 DESCRIPTION:This session will guide you in how to use 25Live\, important t
  imelines when planning events\, forms and where to access them\, and much 
@@ -273,7 +260,7 @@ BEGIN:VEVENT
 SUMMARY:Reconnect to Campus
 DTSTART:20270112T160000
 DTEND:20270112T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:825efee860f9a96a36fd5811657b4d@worcester-colleges
 DESCRIPTION:Looking to reconnect or jump start your co-curricular involvem
  ent? RSVP to attend “Reconnect with Campus” on Wednesday\, January 12 
@@ -299,7 +286,7 @@ BEGIN:VEVENT
 SUMMARY:SAO Leadership Day
 DTSTART:20270112T150000
 DTEND:20270112T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1d4f47492de895f0acbaae79003d51@worcester-colleges
 DESCRIPTION:SAO's annual leadership training for student organizations! --
  - Event Details: https://mywpi.wpi.edu/rsvp?id=405976\n\nSource: Worcester
@@ -311,7 +298,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball at Lehigh
 DTSTART:20270113T230000
 DTEND:20270114T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:880d33a866913451b79470a6071ae1@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball at Lehigh Streaming Video: https:/
  /www.espn.com/watch/ --- Event Details: https://myhc.holycross.edu/rsvp?id
@@ -325,7 +312,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270115T150000
 DTEND:20270115T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:30f701b451fbedb3a68467717b4bfc@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405403\n
@@ -338,7 +325,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Swimming & Diving vs Colgate - Senior Day
 DTSTART:20270115T170000
 DTEND:20270115T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:8a264d92f1d825a2feee69237fa088@worcester-colleges
 DESCRIPTION:Holy Cross Men's Swimming & Diving vs Colgate - Senior Day ---
   Event Details: https://myhc.holycross.edu/rsvp?id=2152420\n\nSource: Coll
@@ -352,7 +339,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Ice Hockey at Boston University
 DTSTART:20270115T050000
 DTEND:20270116T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e74c5c8c2ecffa30ad65d6d4b4dab5@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey at Boston University --- Event D
  etails: https://myhc.holycross.edu/rsvp?id=2153288\n\nSource: College of t
@@ -365,7 +352,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270115T220000
 DTEND:20270116T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:9ed35013a8fc70a19356af19392cac@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -378,7 +365,7 @@ BEGIN:VEVENT
 SUMMARY:CBF - Friday Night Fellowship
 DTSTART:20270116T000000
 DTEND:20270116T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:10817cf577c98ba2b88185bb8d063a@worcester-colleges
 DESCRIPTION:Worship through song\, learn about the word from a speaker\, a
  nd spend time in fellowship with other CBFers! All are welcome! Every Frid
@@ -394,7 +381,7 @@ SUMMARY:Holy Cross Men's Basketball vs Colgate - First Responders Day | Ki
  ds Cheer Free | Postgame Autographs
 DTSTART:20270116T190000
 DTEND:20270116T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:763608425b769d73a5040c037a1adf@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Colgate - First Responders Day 
  | Kids Cheer Free | Postgame Autographs Streaming Video: https://www.espn.
@@ -412,7 +399,7 @@ SUMMARY:Holy Cross Men's Ice Hockey vs Niagara - Dad Night / Education App
  reciation / Millbury Town Spotlight / Kids Cheer Free
 DTSTART:20270116T230000
 DTEND:20270117T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6490b19465a1695509e1887dbb3f36@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey vs Niagara - Dad Night / Education
   Appreciation / Millbury Town Spotlight / Kids Cheer Free Streaming Video:
@@ -430,7 +417,7 @@ SUMMARY:Holy Cross Men's Ice Hockey vs Niagara - National Hat Day / Paxton
   Town Spotlight
 DTSTART:20270116T000000
 DTEND:20270116T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3ba153b5eefff5a9652b036a85a1a3@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey vs Niagara - National Hat Day / Pa
  xton Town Spotlight Streaming Video: https://www.flohockey.tv/live/281876 
@@ -448,7 +435,7 @@ SUMMARY:Holy Cross Men's Track & Field at Rhode Island Invitational - Mack
  al Field House
 DTSTART:20270116T160000
 DTEND:20270116T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3f478a3b1db2d6fa94da412df53a06@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at Rhode Island Invitational - 
  Mackal Field House --- Event Details: https://myhc.holycross.edu/rsvp?id=2
@@ -462,7 +449,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball at Colgate
 DTSTART:20270116T190000
 DTEND:20270116T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:907bd92a976b8519a3cf85c3df6614@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball at Colgate Streaming Video: http
  s://www.espn.com/watch/schedule --- Event Details: https://myhc.holycross.
@@ -477,7 +464,7 @@ SUMMARY:Holy Cross Men's Track & Field at UMass Invitational - The Track a
  t New Balance
 DTSTART:20270117T140000
 DTEND:20270117T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5f893f10813c7e4c59ed1761dd1c87@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at UMass Invitational - The Tra
  ck at New Balance --- Event Details: https://myhc.holycross.edu/rsvp?id=21
@@ -491,7 +478,7 @@ BEGIN:VEVENT
 SUMMARY:Martin Luther King Jr. Day: NO CLASSES
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:afa54283488eb8c31bd7cf025a1f31@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/martin-luther-king-jr-day-no-classes-3/
@@ -504,7 +491,7 @@ BEGIN:VEVENT
 SUMMARY:Classes begin: day\, evening\, graduate
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7b591348d30ca4ee9da4fa8c19f2a9@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/classes-begin-day-evening-graduate-10/
@@ -516,7 +503,7 @@ BEGIN:VEVENT
 SUMMARY:Connections Café
 DTSTART:20270119T223000
 DTEND:20270119T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7d1ff186a61271992413fadbc0aea6@worcester-colleges
 DESCRIPTION:Hot Cocoa? Alone or with a friend? Join us and connect with ot
  hers. Come as you are! Grab hot cocoa and cookies\, play some games\, and 
@@ -532,7 +519,7 @@ BEGIN:VEVENT
 SUMMARY:Employer Spotlight: Rosen Associates Dental Recruiting Tabling
 DTSTART:20270119T000000
 DTEND:20270119T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:00cc34bc65650e56fcf67a90919199@worcester-colleges
 DESCRIPTION:Rosen Dental Recruiting is the match-maker between job-seeking
   dental professionals and the private practices that need them with no upf
@@ -550,7 +537,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Swimming & Diving vs Providence
 DTSTART:20270120T220000
 DTEND:20270121T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5094e641a5b6531d18701086dfabb4@worcester-colleges
 DESCRIPTION:Holy Cross Men's Swimming & Diving vs Providence --- Event Det
  ails: https://myhc.holycross.edu/rsvp?id=2152421\n\nSource: College of the
@@ -563,7 +550,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball vs Bucknell
 DTSTART:20270120T230000
 DTEND:20270121T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:11db79b16bb5349af3e603d37f4455@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball vs Bucknell Streaming Video: htt
  ps://www.espn.com/watch/schedule Tickets: https://tickets.goholycross.com/
@@ -579,7 +566,7 @@ BEGIN:VEVENT
 SUMMARY:Wachusett Wednesdays 2027!
 DTSTART:20270120T230000
 DTEND:20270121T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a8901a3f95bdd86164aef394218d40@worcester-colleges
 DESCRIPTION:Join Outing Club for an evening of skiing and snowboarding at 
  Wachusett Mountain. --- Event Details: https://mywpi.wpi.edu/rsvp?id=40681
@@ -592,7 +579,7 @@ BEGIN:VEVENT
 SUMMARY:“Currents 27” Art Exhibition Opening Reception
 DTSTART:20270121T160000
 DTEND:20270121T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:844c4aa0618f7f016037f820664e5a@worcester-colleges
 DESCRIPTION:In Currents 27\, VPA art students and recent alumni present pi
  eces from their personal bodies of work in a display of the techniques\, c
@@ -613,7 +600,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball at Bucknell
 DTSTART:20270121T000000
 DTEND:20270121T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e8b1d3acf00c4761c663daab2e9283@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball at Bucknell Streaming Video: https
  ://www.espn.com/watch/ Tickets: https://bucknell.jump.com/ --- Event Detai
@@ -627,7 +614,7 @@ BEGIN:VEVENT
 SUMMARY:Students for Life March for Life Travel Trip
 DTSTART:20270121T140000
 DTEND:20270124T140000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3bfad8931cd78a8180341336ab2abc@worcester-colleges
 DESCRIPTION:Event is created for Students for Life members to sign up and 
  complete waiver for the March for Life in Washington\, D.C. from January 2
@@ -641,7 +628,7 @@ BEGIN:VEVENT
 SUMMARY:CAB Winter Training
 DTSTART:20270122T190000
 DTEND:20270124T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d355560ee33d490333546e376ecf97@worcester-colleges
 DESCRIPTION:CAB Winter Training will include forecasting out the spring se
  mester events\, team dynamics and building workshops and more. --- Event D
@@ -656,7 +643,7 @@ SUMMARY:“Currents 27” Art Exhibition at the Mary Cosgrove Dolphin Gall
  ery
 DTSTART:20270122T110000
 DTEND:20270220T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:09839585b5db6285ec689955aa0465@worcester-colleges
 DESCRIPTION:In Currents 27\, VPA art students and recent alumni present pi
  eces from their personal bodies of work\, highlighting the techniques\, cr
@@ -675,7 +662,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270122T150000
 DTEND:20270122T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:2eb942446f9796f65e4dd9d4e15f02@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405404\n
@@ -689,7 +676,7 @@ SUMMARY:Holy Cross Men's Track & Field at River Hawk Invitational - The Tr
  ack at New Balance
 DTSTART:20270122T140000
 DTEND:20270122T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1eab0002cb543da84144624c1345a6@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at River Hawk Invitational - Th
  e Track at New Balance --- Event Details: https://myhc.holycross.edu/rsvp?
@@ -703,7 +690,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Ice Hockey at Providence
 DTSTART:20270122T230000
 DTEND:20270123T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b58ff82ee7a3ef627aa5a67a90b946@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey at Providence TV: ESPN+ Streamin
  g Video: https://www.espn.com/watch/schedule --- Event Details: https://my
@@ -717,7 +704,7 @@ BEGIN:VEVENT
 SUMMARY:Mean Girls - VOX Musical Theatre C-Term Show
 DTSTART:20270122T003000
 DTEND:20270122T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:348ccc41935b5ad978f5e02b852de4@worcester-colleges
 DESCRIPTION:VOX Musical Theatre is excited to be putting on Mean Girls thi
  s C-Term! Come see it on January 21st-23rd at Alden Hall\, and you'll be i
@@ -733,7 +720,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270122T170000
 DTEND:20270122T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ae756aa89e8c0c3046a8bea961d42f@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -747,7 +734,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270122T220000
 DTEND:20270123T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d8905e1f13d1563f1569d0ec62466a@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -760,7 +747,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270123T210000
 DTEND:20270123T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:acdbee5f62cc76725f5993b4c02e60@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -773,7 +760,7 @@ BEGIN:VEVENT
 SUMMARY:CBF - Friday Night Fellowship
 DTSTART:20270123T000000
 DTEND:20270123T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:77f90ce20852cad4ec560f5a09f6dd@worcester-colleges
 DESCRIPTION:Worship through song\, learn about the word from a speaker\, a
  nd spend time in fellowship with other CBFers! All are welcome! Every Frid
@@ -789,7 +776,7 @@ SUMMARY:Holy Cross Men's Basketball vs Boston University - Education Appre
  ciation | Youth Day | Postgame Autographs | Turnpike Trophy
 DTSTART:20270123T190000
 DTEND:20270123T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e35d39c0efba15b2f4e8de05e682b4@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Boston University - Education A
  ppreciation | Youth Day | Postgame Autographs | Turnpike Trophy Streaming 
@@ -807,7 +794,7 @@ SUMMARY:Holy Cross Women's Basketball at Boston University - Turnpike Trop
  hy
 DTSTART:20270123T190000
 DTEND:20270123T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:37217f61fc42e540e2cacdeef5b974@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball at Boston University - Turnpike 
  Trophy Streaming Video: https://www.espn.com/watch/schedule --- Event Deta
@@ -821,7 +808,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Ice Hockey vs Providence
 DTSTART:20270123T050000
 DTEND:20270124T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c3feb4491f45c039a27d63d9dafcfb@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey vs Providence --- Event Details:
   https://myhc.holycross.edu/rsvp?id=2153291\n\nSource: College of the Holy
@@ -836,7 +823,7 @@ SUMMARY:Holy Cross Women's Ice Hockey vs Providence - Alumnae Day | Youth
  Day
 DTSTART:20270123T230000
 DTEND:20270124T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:083f73d4be539daa18e2ecb5e706da@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey vs Providence - Alumnae Day | Yo
  uth Day TV: ESPN+ Streaming Video: https://www.espn.com/watch/schedule ---
@@ -853,7 +840,7 @@ SUMMARY:Holy Cross Women's Track & Field at River Hawk Invitational - The
  Track at New Balance
 DTSTART:20270123T150000
 DTEND:20270123T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e9d7f7cb5085e604f98e3cd701ef85@worcester-colleges
 DESCRIPTION:Holy Cross Women's Track & Field at River Hawk Invitational - 
  The Track at New Balance --- Event Details: https://myhc.holycross.edu/rsv
@@ -867,7 +854,7 @@ BEGIN:VEVENT
 SUMMARY:Mean Girls - VOX Musical Theatre C-Term Show
 DTSTART:20270123T003000
 DTEND:20270123T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b74bc83fc490d0394c77eb43ef799c@worcester-colleges
 DESCRIPTION:VOX Musical Theatre is excited to be putting on Mean Girls thi
  s C-Term! Come see it on January 21st-23rd at Alden Hall\, and you'll be i
@@ -883,7 +870,7 @@ BEGIN:VEVENT
 SUMMARY:Men's Club Basketball Game
 DTSTART:20270123T150000
 DTEND:20270123T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:928c67a095ba1edca6f8a862c928d4@worcester-colleges
 DESCRIPTION:Men's Club Basketball is playing against Stonehill College fro
  m 10-2pm on 1/23/2027. --- Event Details: https://mywpi.wpi.edu/rsvp?id=40
@@ -896,7 +883,7 @@ BEGIN:VEVENT
 SUMMARY:Women's Club Basketball Contest
 DTSTART:20270123T170000
 DTEND:20270123T193000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f8756d89a7b240ec5df603a88845df@worcester-colleges
 DESCRIPTION:WPI Vs Dartmouth --- Event Details: https://mywpi.wpi.edu/rsvp
  ?id=406743\n\nSource: Worcester Polytechnic Institute\nEvent page: https:/
@@ -908,7 +895,7 @@ BEGIN:VEVENT
 SUMMARY:♿Access Together: A DREAM Semester Kickoff❄️
 DTSTART:20270125T200000
 DTEND:20270125T213000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:86187c9de44866fce745fc8b4d896d@worcester-colleges
 DESCRIPTION:Kick off the semester with purpose! Join us as we build commun
  ity and celebrate the access we create together.♿❄️ --- Event Detail
@@ -922,7 +909,7 @@ BEGIN:VEVENT
 SUMMARY:Last day to add courses
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b5ab7e751f2d10022055f106d7f10a@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/last-day-to-add-day-courses-6/
@@ -934,7 +921,7 @@ BEGIN:VEVENT
 SUMMARY:Senior Convocation - Class of 2027
 DTSTART:20270125T220000
 DTEND:20270125T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6a850abf7f770359e8e04388fa7519@worcester-colleges
 DESCRIPTION:Designed for and by seniors on the eve of their final semester
  \, the annual event offers fourth-year students an opportunity to reflect 
@@ -949,7 +936,7 @@ BEGIN:VEVENT
 SUMMARY:Connections Café
 DTSTART:20270126T223000
 DTEND:20270126T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:0c4ab1958a4998c416d139f24481f8@worcester-colleges
 DESCRIPTION:Hot Cocoa? Alone or with a friend? Join us and connect with ot
  hers. Come as you are! Grab hot cocoa and cookies\, play some games\, and 
@@ -965,7 +952,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270126T230000
 DTEND:20270127T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f0fe677424e7f464717030f033b025@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -979,7 +966,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270126T223000
 DTEND:20270126T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e7d4b168cd6908d9e7acf9431d518c@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -993,7 +980,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball at Army West Point
 DTSTART:20270127T230000
 DTEND:20270128T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f66d4c26e61b9bd0afbc65cffc86c0@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball at Army West Point Streaming Video
  : https://www.espn.com/watch/ Streaming Audio: https://thevarsitynetwork.c
@@ -1009,7 +996,7 @@ BEGIN:VEVENT
 SUMMARY:RA Information Session
 DTSTART:20270127T210000
 DTEND:20270127T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:4a2a8610d26727f468d8880c2e5130@worcester-colleges
 DESCRIPTION:Learn more about the RA (resident assistant) position for the 
  2027-2028 academic year --- Event Details: https://myhc.holycross.edu/rsvp
@@ -1023,7 +1010,7 @@ BEGIN:VEVENT
 SUMMARY:VOX Musical Theatre GBM
 DTSTART:20270127T000000
 DTEND:20270127T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:0ab095263b4c01628c60fa1d882161@worcester-colleges
 DESCRIPTION:VOX's weekly General Body Meeting! They take place every week 
  on Tuesdays 7pm somewhere in Salisbury! --- Event Details: https://mywpi.w
@@ -1036,7 +1023,7 @@ BEGIN:VEVENT
 SUMMARY:Wachusett Wednesdays 2027!
 DTSTART:20270127T230000
 DTEND:20270128T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7a8709d4b3fd027c53c9ded01c9eac@worcester-colleges
 DESCRIPTION:Join Outing Club for an evening of skiing and snowboarding at 
  Wachusett Mountain. --- Event Details: https://mywpi.wpi.edu/rsvp?id=40688
@@ -1049,7 +1036,7 @@ BEGIN:VEVENT
 SUMMARY:RA Application Info Session
 DTSTART:20270128T160000
 DTEND:20270128T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:8dd9f646647000f519f07e7166cde8@worcester-colleges
 DESCRIPTION:Info session for the resident assistant position --- Event Det
  ails: https://myhc.holycross.edu/rsvp?id=2155553\n\nSource: College of the
@@ -1061,7 +1048,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270128T190000
 DTEND:20270129T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6e150ccbd0e81b9d2b4a898929ff2e@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -1075,7 +1062,7 @@ BEGIN:VEVENT
 SUMMARY:Connections Café
 DTSTART:20270129T220000
 DTEND:20270129T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:faaa52bf5a4bcd618915c3473c8946@worcester-colleges
 DESCRIPTION:Hot Cocoa? Alone or with a friend? Join us and connect with ot
  hers. Come as you are! Grab hot cocoa and cookies\, play some games\, and 
@@ -1091,7 +1078,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270129T150000
 DTEND:20270129T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a9f5940f211bcbcba0c62288f0e53a@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405405\n
@@ -1105,7 +1092,7 @@ SUMMARY:Holy Cross Men's Track & Field at Harvard Invitational - Gordon In
  door Track
 DTSTART:20270129T140000
 DTEND:20270129T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b8c9e3239af51afacceeb3a2827731@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at Harvard Invitational - Gordo
  n Indoor Track --- Event Details: https://myhc.holycross.edu/rsvp?id=21553
@@ -1119,7 +1106,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Ice Hockey at Northeastern
 DTSTART:20270129T000000
 DTEND:20270129T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b4964556c719a816d2e481c1b306de@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey at Northeastern TV: ESPN+ Stream
  ing Video: https://www.espn.com/watch/schedule --- Event Details: https://
@@ -1134,7 +1121,7 @@ SUMMARY:Holy Cross Women's Ice Hockey vs Northeastern - Winter Homecoming
  | Pink the Rink | Cousy Cup
 DTSTART:20270129T230000
 DTEND:20270130T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7d3cfa4c67ad90ab374b7eb1bfb097@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey vs Northeastern - Winter Homecom
  ing | Pink the Rink | Cousy Cup TV: ESPN+ Streaming Video: https://www.esp
@@ -1151,7 +1138,7 @@ SUMMARY:Holy Cross Women's Track & Field at John Thomas Terrier Classic -
  Boston University Track & Tennis Center
 DTSTART:20270129T140000
 DTEND:20270129T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e5d3f1455d926f681b9383b5356a18@worcester-colleges
 DESCRIPTION:Holy Cross Women's Track & Field at John Thomas Terrier Classi
  c - Boston University Track & Tennis Center --- Event Details: https://myh
@@ -1165,7 +1152,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270129T170000
 DTEND:20270129T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:56bfb052c5cafdb0902f8299495633@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -1179,7 +1166,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270129T190000
 DTEND:20270130T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:672c0609c29775afcec2e93aa115eb@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -1193,7 +1180,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270129T220000
 DTEND:20270130T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:54ebc3ff550ae8d8f7714268c4edae@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -1206,7 +1193,7 @@ BEGIN:VEVENT
 SUMMARY:CBF - Friday Night Fellowship
 DTSTART:20270130T000000
 DTEND:20270130T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:fc5126c2dad583ed9fa63e14115a36@worcester-colleges
 DESCRIPTION:Worship through song\, learn about the word from a speaker\, a
  nd spend time in fellowship with other CBFers! All are welcome! Every Frid
@@ -1221,7 +1208,7 @@ BEGIN:VEVENT
 SUMMARY:Club Hockey Game
 DTSTART:20270130T000000
 DTEND:20270130T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:0cc8c3378ade4c7c052d1d1c4a6366@worcester-colleges
 DESCRIPTION:Away Game vs Uconn --- Event Details: https://myhc.holycross.e
  du/rsvp?id=2154436\n\nSource: College of the Holy Cross\nEvent page: https
@@ -1234,7 +1221,7 @@ SUMMARY:Holy Cross Men's Basketball vs Loyola (Md.) - Winter Homecoming |
  Coaches vs. Cancer
 DTSTART:20270130T180000
 DTEND:20270130T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:426482d88aaec7672491d7257f2156@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Loyola (Md.) - Winter Homecomin
  g | Coaches vs. Cancer Streaming Video: https://www.espn.com/watch/ Ticket
@@ -1251,7 +1238,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Ice Hockey vs Robert Morris
 DTSTART:20270130T050000
 DTEND:20270131T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:415465ed60fc6a4cdc04484db617ae@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey vs Robert Morris --- Event Details
  : https://myhc.holycross.edu/rsvp?id=2151959\n\nSource: College of the Hol
@@ -1265,7 +1252,7 @@ SUMMARY:Holy Cross Men's Ice Hockey vs Robert Morris - Beach Bash / Westbo
  rough Town Spotlight
 DTSTART:20270130T220000
 DTEND:20270131T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:91b39a016a25b93b4222ae26f5e50b@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey vs Robert Morris - Beach Bash / We
  stborough Town Spotlight Streaming Video: https://www.flohockey.tv/live/28
@@ -1283,7 +1270,7 @@ SUMMARY:Holy Cross Men's Track & Field at John Thomas Terrier Classic - Bo
  ston University Track & Tennis Center
 DTSTART:20270130T140000
 DTEND:20270130T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7e539b30810179b0a5706211aad4cf@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at John Thomas Terrier Classic 
  - Boston University Track & Tennis Center --- Event Details: https://myhc.
@@ -1297,7 +1284,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball at Loyola (Md.)
 DTSTART:20270130T180000
 DTEND:20270130T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1136a3f5a3e9df6996ee70d6d8652c@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball at Loyola (Md.) Streaming Video:
   https://www.espn.com/watch/schedule --- Event Details: https://myhc.holyc
@@ -1311,7 +1298,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Ice Hockey at Northeastern
 DTSTART:20270130T050000
 DTEND:20270131T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c49201c0f042f3d10ab80ff8cbf047@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey at Northeastern --- Event Detail
  s: https://myhc.holycross.edu/rsvp?id=2153294\n\nSource: College of the Ho
@@ -1325,7 +1312,7 @@ SUMMARY:Holy Cross Women's Track & Field at Harvard Invitational - Gordon
  Indoor Track
 DTSTART:20270130T140000
 DTEND:20270130T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:0684c6e2e3c98ec06d1031b35bb4ff@worcester-colleges
 DESCRIPTION:Holy Cross Women's Track & Field at Harvard Invitational - Gor
  don Indoor Track --- Event Details: https://myhc.holycross.edu/rsvp?id=215
@@ -1339,7 +1326,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270130T190000
 DTEND:20270131T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6a23a1b52e862aeec127915b1554f6@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -1353,7 +1340,7 @@ BEGIN:VEVENT
 SUMMARY:HC Goes Unified Basketball
 DTSTART:20270131T160000
 DTEND:20270131T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:4ca440574c3cfa6fb761af8e3345fe@worcester-colleges
 DESCRIPTION:COLLEGE OF THE HOLY CROSS WAIVER AND ASSUMPTION OF RISK Holy C
  ross Goes Unified 2026-2027 Participant\, signed below\, has voluntarily c
@@ -1427,7 +1414,7 @@ SUMMARY:Holy Cross Men's Ice Hockey vs Robert Morris - Youth Day / Grafton
   Town Spotlight
 DTSTART:20270131T190000
 DTEND:20270131T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:15c4d53b06696f5cd2875065dbc51e@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey vs Robert Morris - Youth Day / Gra
  fton Town Spotlight Streaming Video: https://www.flohockey.tv/live/281895 
@@ -1444,7 +1431,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270131T190000
 DTEND:20270201T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f606daad9f22387684a800c37157cf@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -1458,7 +1445,7 @@ BEGIN:VEVENT
 SUMMARY:Winter 2027 SPEECH Peer Educator Workshop
 DTSTART:20270131T190000
 DTEND:20270131T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:8aa27742fc6c3b893d671605a008c9@worcester-colleges
 DESCRIPTION:SPEECH Peer Educators workshop to plan ahead for the spring 20
  27 semester and receive combined training. --- Event Details: https://myhc
@@ -1472,7 +1459,7 @@ BEGIN:VEVENT
 SUMMARY:2/1 Green Living Certification Tabling
 DTSTART:20270201T163000
 DTEND:20270201T183000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5dae77e9538645c0f4ac77cb39746c@worcester-colleges
 DESCRIPTION:Join us near Cool Beans for a Green Living Certification tabli
  ng event! Learn how to be more sustainable on campus and get validated for
@@ -1487,7 +1474,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball at Lafayette
 DTSTART:20270201T233000
 DTEND:20270202T013000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:208c7fcaf38077d19398c71e408454@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball at Lafayette --- Event Details: ht
  tps://myhc.holycross.edu/rsvp?id=2154244\n\nSource: College of the Holy Cr
@@ -1500,7 +1487,7 @@ BEGIN:VEVENT
 SUMMARY:Last day to drop courses
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:67ef1ec8fb7565af48ac0fb61e1b68@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/last-day-to-drop-day-courses-6/
@@ -1512,7 +1499,7 @@ BEGIN:VEVENT
 SUMMARY:Connections Café
 DTSTART:20270202T223000
 DTEND:20270202T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:81169fb6ffe9be246cecd517a2830d@worcester-colleges
 DESCRIPTION:Coffee? Alone or with a friend? Join us and connect with other
  s. Come as you are! Grab a coffee and snacks\, play some games\, and meet 
@@ -1528,7 +1515,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270202T230000
 DTEND:20270203T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d8c2ead5b2402d4c9cc9275d77bcf0@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -1543,7 +1530,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270202T030000
 DTEND:20270202T031500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:66304391206dfad77ae15651d26340@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155451\n\nSourc
@@ -1557,7 +1544,7 @@ BEGIN:VEVENT
 SUMMARY:RSO Cardholder Expense Report Training
 DTSTART:20270202T211500
 DTEND:20270202T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f827d3c3593bca227bb68450953d5e@worcester-colleges
 DESCRIPTION:RSO P-Card holders are required to attend this in-person with 
  members of the College Finance Team\, OSI\, and Campus Recreation to get r
@@ -1573,7 +1560,7 @@ BEGIN:VEVENT
 SUMMARY:RSO Winter Training 2027
 DTSTART:20270202T220000
 DTEND:20270202T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:56efc5717b7e25f94438e4dba5d796@worcester-colleges
 DESCRIPTION:RSO e-board members are required to attend this training sessi
  on covering important updates\, upcoming events\, key deadlines\, and remi
@@ -1594,7 +1581,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270202T223000
 DTEND:20270202T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:02d0ff7dc161c043d3db33f76134bf@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -1608,7 +1595,7 @@ BEGIN:VEVENT
 SUMMARY:Bagel Wednesday
 DTSTART:20270203T143000
 DTEND:20270203T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:4993351b0f73fa9574ec29f4e5060d@worcester-colleges
 DESCRIPTION:Please join the members of the Chaplains' Office at Campion Ho
  use on the first Wednesday of every month for Bagel Wednesday. Starting at
@@ -1626,7 +1613,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball vs Lafayette
 DTSTART:20270203T230000
 DTEND:20270204T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e305e2cc9d66beba18134258d3826f@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball vs Lafayette Streaming Video: ht
  tps://www.espn.com/watch/schedule Tickets: https://tickets.goholycross.com
@@ -1642,7 +1629,7 @@ BEGIN:VEVENT
 SUMMARY:Love Letters to the Earth!
 DTSTART:20270203T000000
 DTEND:20270203T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:643e63794cf4294ac4eb483a16aa63@worcester-colleges
 DESCRIPTION:Join Eco-Action to create Valentines for the Earth for Valenti
  ne's Day! --- Event Details: https://myhc.holycross.edu/rsvp?id=2155361\n
@@ -1656,7 +1643,7 @@ BEGIN:VEVENT
 SUMMARY:RSO Cardholder Expense Report Training (Inclement Weather Date)
 DTSTART:20270203T211500
 DTEND:20270203T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6b3f9557c5efbfa7acf922ad619880@worcester-colleges
 DESCRIPTION:RSO P-Card holders are required to attend this in-person with 
  members of the College Finance Team\, OSI\, and Campus Recreation to get r
@@ -1672,7 +1659,7 @@ BEGIN:VEVENT
 SUMMARY:RUNsilience 2027 Half marathon sign up
 DTSTART:20270203T110000
 DTEND:20270404T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:9cd33d4b1b1036e49fac6fc2eee8a0@worcester-colleges
 DESCRIPTION:More than 300 Holy Cross students have completed their first h
  alf marathon through RUNsilience! But this program is about so much more t
@@ -1701,7 +1688,7 @@ BEGIN:VEVENT
 SUMMARY:VOX Musical Theatre GBM
 DTSTART:20270203T000000
 DTEND:20270203T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:fc7206ed008cbb280705b0c31104c1@worcester-colleges
 DESCRIPTION:VOX's weekly General Body Meeting! They take place every week 
  on Tuesdays 7pm somewhere in Salisbury! --- Event Details: https://mywpi.w
@@ -1714,7 +1701,7 @@ BEGIN:VEVENT
 SUMMARY:Wachusett Wednesdays 2027!
 DTSTART:20270203T230000
 DTEND:20270204T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:8cfa3e88271bc8b8e4f8abc86c6ad2@worcester-colleges
 DESCRIPTION:Join Outing Club for an evening of skiing and snowboarding at 
  Wachusett Mountain. --- Event Details: https://mywpi.wpi.edu/rsvp?id=40688
@@ -1727,7 +1714,7 @@ BEGIN:VEVENT
 SUMMARY:Fools on the Hill Pop Up Performance
 DTSTART:20270204T030000
 DTEND:20270204T031500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7554e08feee1ed39e1a2c72d1f622d@worcester-colleges
 DESCRIPTION:Stop by Hogan for a performance by the Fools on the Hill acape
  lla group! --- Event Details: https://myhc.holycross.edu/rsvp?id=2155445\n
@@ -1741,7 +1728,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270204T190000
 DTEND:20270205T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:803433033cb127afa5794584887040@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -1755,7 +1742,7 @@ BEGIN:VEVENT
 SUMMARY:Taxes: Take the Fear Out of Filing
 DTSTART:20270204T230000
 DTEND:20270205T001500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b904be251278e0590c26cdf8968b04@worcester-colleges
 DESCRIPTION:Whether you’re filing your first tax return\, working while 
  in school\, completing an internship\, or balancing multiple sources of in
@@ -1775,7 +1762,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270205T150000
 DTEND:20270205T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:bbd729337ee3156d5644fffa8d1d3e@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405406\n
@@ -1789,7 +1776,7 @@ SUMMARY:Holy Cross Men's Swimming & Diving at Boston University Winter Ope
  n
 DTSTART:20270205T230000
 DTEND:20270206T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3514817e7254613ecc1c69892bb47f@worcester-colleges
 DESCRIPTION:Holy Cross Men's Swimming & Diving at Boston University Winter
   Open --- Event Details: https://myhc.holycross.edu/rsvp?id=2152424\n\nSou
@@ -1803,7 +1790,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270205T170000
 DTEND:20270205T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:014b15ad316edc9b74b2905ec3c8fb@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -1817,7 +1804,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270205T190000
 DTEND:20270206T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5ff103d5e2ad50c70d0772c99f3206@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -1831,7 +1818,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270205T220000
 DTEND:20270206T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6e8a5f26f52c7e2cb79e55c4348b59@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -1844,7 +1831,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Arab Cultural Night
 DTSTART:20270206T000000
 DTEND:20270206T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b53838c43427bf2da3551002071a2b@worcester-colleges
 DESCRIPTION:A festive night inspired by Middle Eastern culture! Join us fo
  r a night of traditional food\, dance\, henna\, and more. Dress up\, celeb
@@ -1859,7 +1846,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270206T210000
 DTEND:20270206T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:18fd6bbdebc33bf522e6addfd2efb5@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -1872,7 +1859,7 @@ BEGIN:VEVENT
 SUMMARY:CBF - Friday Night Fellowship
 DTSTART:20270206T000000
 DTEND:20270206T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f5d50d5a2ebc0571378a4988ace964@worcester-colleges
 DESCRIPTION:Worship through song\, learn about the word from a speaker\, a
  nd spend time in fellowship with other CBFers! All are welcome! Every Frid
@@ -1887,7 +1874,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball at Navy
 DTSTART:20270206T190000
 DTEND:20270206T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:47a2df13308a3d2d1b9a42ba9b62e9@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball at Navy Streaming Video: https://w
  ww.espn.com/watch/ Tickets: https://navysports.evenue.net/event/B2026/MB10
@@ -1902,7 +1889,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Ice Hockey at Bentley
 DTSTART:20270206T000000
 DTEND:20270206T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1eaf838f78db10393c56664b197854@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey at Bentley Streaming Video: https:
  //www.flohockey.tv/live/281884 Tickets: https://www.etix.com/ticket/p/6064
@@ -1918,7 +1905,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse at Providence
 DTSTART:20270206T170000
 DTEND:20270206T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f4a9e72e0741ba4e77f29db37c3ee9@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse at Providence Streaming Video: https
  ://plus.espn.com/ --- Event Details: https://myhc.holycross.edu/rsvp?id=21
@@ -1933,7 +1920,7 @@ SUMMARY:Holy Cross Men's Swimming & Diving at Boston University Winter Ope
  n
 DTSTART:20270206T170000
 DTEND:20270206T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ade76d73216a7745c7c9ea90f9a80f@worcester-colleges
 DESCRIPTION:Holy Cross Men's Swimming & Diving at Boston University Winter
   Open --- Event Details: https://myhc.holycross.edu/rsvp?id=2152425\n\nSou
@@ -1948,7 +1935,7 @@ SUMMARY:Holy Cross Men's Track & Field at IC4A Indoor Championship - Bosto
  n University Track & Tennis Center
 DTSTART:20270206T140000
 DTEND:20270207T140000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:933c5692b30370589efc547614af3f@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at IC4A Indoor Championship - B
  oston University Track & Tennis Center --- Event Details: https://myhc.hol
@@ -1962,7 +1949,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Ice Hockey vs Northeastern
 DTSTART:20270206T180000
 DTEND:20270206T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:967612923e04dc849cec0173bb91ab@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey vs Northeastern --- Event Detail
  s: https://myhc.holycross.edu/rsvp?id=2153297\n\nSource: College of the Ho
@@ -1977,7 +1964,7 @@ SUMMARY:Holy Cross Women's Ice Hockey vs Northeastern - National Girls & W
  omen in Sports Day | Relay for Life
 DTSTART:20270206T170000
 DTEND:20270206T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:8ebc7f4b2396b012e7fbddd303e383@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey vs Northeastern - National Girls
   & Women in Sports Day | Relay for Life TV: ESPN+ Streaming Video: https:/
@@ -1993,7 +1980,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270206T190000
 DTEND:20270207T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:60e77d8a86b892c541500d96555185@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -2007,7 +1994,7 @@ BEGIN:VEVENT
 SUMMARY:HC Goes Unified Basketball
 DTSTART:20270207T160000
 DTEND:20270207T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ded4efcd692aa677e82223e96736b9@worcester-colleges
 DESCRIPTION:COLLEGE OF THE HOLY CROSS WAIVER AND ASSUMPTION OF RISK Holy C
  ross Goes Unified 2026-2027 Participant\, signed below\, has voluntarily c
@@ -2081,7 +2068,7 @@ SUMMARY:Holy Cross Men's Golf at Dorado Beach Collegiate - Dorado Beach Re
  sort & Club
 DTSTART:20270207T050000
 DTEND:20270208T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:58d2897af4010848a0ff5a7f3a8bf5@worcester-colleges
 DESCRIPTION:Holy Cross Men's Golf at Dorado Beach Collegiate - Dorado Beac
  h Resort & Club --- Event Details: https://myhc.holycross.edu/rsvp?id=2153
@@ -2095,7 +2082,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270207T190000
 DTEND:20270208T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ed609b28b6f5f1e402bd4c7dccd39b@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -2109,7 +2096,7 @@ BEGIN:VEVENT
 SUMMARY:Women's Club Ice Hockey Game vs. Assumption University
 DTSTART:20270207T223000
 DTEND:20270208T003000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:bca5809633317fc8f6d44d9be211cd@worcester-colleges
 DESCRIPTION:Holy Cross Women's Club Ice Hockey Senior Night! This game at 
  the Hart Center at Holy Cross vs. Assumption University to celebrate our s
@@ -2125,7 +2112,7 @@ SUMMARY:Autobiography of Red Book Discussion with Classics\, English\, and
   Library Book Club
 DTSTART:20270208T170000
 DTEND:20270208T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1c0a02bd9a84b1f5cea84a33fcd112@worcester-colleges
 DESCRIPTION:Join the Department of Classics\, Department of English\, and 
  Library Book Club for a discussion of 2026 Nobel Laureate Anne Carson’s 
@@ -2151,7 +2138,7 @@ SUMMARY:Holy Cross Men's Golf at Dorado Beach Collegiate - Dorado Beach Re
  sort & Club
 DTSTART:20270208T050000
 DTEND:20270209T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:224eedc7e8faa435ea229d64d80d86@worcester-colleges
 DESCRIPTION:Holy Cross Men's Golf at Dorado Beach Collegiate - Dorado Beac
  h Resort & Club --- Event Details: https://myhc.holycross.edu/rsvp?id=2153
@@ -2165,7 +2152,7 @@ BEGIN:VEVENT
 SUMMARY:Sexual Respect Week 2027
 DTSTART:20270208T180000
 DTEND:20270212T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1ddfdb1a909b3ed24c966254bbfb57@worcester-colleges
 DESCRIPTION:Sexual Respect Week reflects on the role we all play in creati
  ng a safe\, healthy\, and respectful campus and is an invitation to engage
@@ -2180,7 +2167,7 @@ BEGIN:VEVENT
 SUMMARY:Connections Café
 DTSTART:20270209T223000
 DTEND:20270209T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e438c4060fae5098b36ef6a14bd5e2@worcester-colleges
 DESCRIPTION:Coffee? Alone or with a friend? Join us and connect with other
  s. Come as you are! Grab a coffee and snacks\, play some games\, and meet 
@@ -2196,7 +2183,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270209T230000
 DTEND:20270210T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f5e4bddf52f191f0eefed953ecbbdd@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -2212,7 +2199,7 @@ SUMMARY:Holy Cross Men's Golf at Dorado Beach Collegiate - Dorado Beach Re
  sort & Club
 DTSTART:20270209T050000
 DTEND:20270210T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c0d4ccf3c8d3315663dbaea831ae96@worcester-colleges
 DESCRIPTION:Holy Cross Men's Golf at Dorado Beach Collegiate - Dorado Beac
  h Resort & Club --- Event Details: https://myhc.holycross.edu/rsvp?id=2153
@@ -2226,7 +2213,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270209T030000
 DTEND:20270209T031500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:548767e38bb545ec175b01277bd741@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155452\n\nSourc
@@ -2240,7 +2227,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270209T223000
 DTEND:20270209T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:840b65ac6a94cb7a12d71fb024191b@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -2254,7 +2241,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball at Bucknell
 DTSTART:20270210T230000
 DTEND:20270211T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:40f0c62a4afa1d2a2670d1d96d2970@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball at Bucknell Streaming Video: htt
  ps://www.espn.com/watch/schedule --- Event Details: https://myhc.holycross
@@ -2268,7 +2255,7 @@ BEGIN:VEVENT
 SUMMARY:Off the Record Pop Up Performance
 DTSTART:20270210T030000
 DTEND:20270210T031500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:bf4319f75b9b5d46d60f17ff1f7710@worcester-colleges
 DESCRIPTION:Stop by Hogan 1st floor for a performance by Off the Record ac
  apella group! --- Event Details: https://myhc.holycross.edu/rsvp?id=215543
@@ -2282,7 +2269,7 @@ BEGIN:VEVENT
 SUMMARY:VOX Musical Theatre GBM
 DTSTART:20270210T000000
 DTEND:20270210T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:181c20041fab32b71f6d6a70bd88c9@worcester-colleges
 DESCRIPTION:VOX's weekly General Body Meeting! They take place every week 
  on Tuesdays 7pm somewhere in Salisbury! --- Event Details: https://mywpi.w
@@ -2295,7 +2282,7 @@ BEGIN:VEVENT
 SUMMARY:Wachusett Wednesdays 2027!
 DTSTART:20270210T230000
 DTEND:20270211T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:486c325e56e5ad41bf43f47ffa98b8@worcester-colleges
 DESCRIPTION:Join Outing Club for an evening of skiing and snowboarding at 
  Wachusett Mountain. --- Event Details: https://mywpi.wpi.edu/rsvp?id=40688
@@ -2309,7 +2296,7 @@ SUMMARY:Holy Cross Men's Basketball vs Bucknell - Ash Wednesday | Academic
   Recognition | Cousy Cup
 DTSTART:20270211T000000
 DTEND:20270211T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:bf221075bf2b1745dd89fe3a372712@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Bucknell - Ash Wednesday | Acad
  emic Recognition | Cousy Cup Streaming Video: https://www.espn.com/watch/ 
@@ -2326,7 +2313,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270211T190000
 DTEND:20270212T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:61b59c99889a1ad396c245d02571fb@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -2340,7 +2327,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270212T150000
 DTEND:20270212T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:cd7d6ad12bdd043390279885682278@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405407\n
@@ -2353,7 +2340,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Ice Hockey at Air Force
 DTSTART:20270212T050000
 DTEND:20270213T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:601ca7e194cf94d007161090611b02@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey at Air Force --- Event Details: ht
  tps://myhc.holycross.edu/rsvp?id=2151964\n\nSource: College of the Holy Cr
@@ -2367,7 +2354,7 @@ SUMMARY:Holy Cross Men's Track & Field at David Hemery Valentine Invitatio
  nal - Boston University Track & Tennis Center
 DTSTART:20270212T140000
 DTEND:20270212T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1d820439fc92f1f7b7d10f5ed900e5@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at David Hemery Valentine Invit
  ational - Boston University Track & Tennis Center --- Event Details: https
@@ -2381,7 +2368,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270212T190000
 DTEND:20270213T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6e82555740bad5d8931f357e4325ac@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -2395,7 +2382,7 @@ BEGIN:VEVENT
 SUMMARY:Wellness Day: Treasure Your Wellness
 DTSTART:20270212T130000
 DTEND:20270213T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6e1abd026d5ebe8dfc155ff9385fea@worcester-colleges
 DESCRIPTION:Wellness Days are built into the academic calendar as days to 
  reflect\, relax\, reconnect\, and reenergize as individuals and as a campu
@@ -2413,7 +2400,7 @@ BEGIN:VEVENT
 SUMMARY:CBF - Friday Night Fellowship
 DTSTART:20270213T000000
 DTEND:20270213T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ff9029d28ad6df222873dc2a8474d3@worcester-colleges
 DESCRIPTION:Worship through song\, learn about the word from a speaker\, a
  nd spend time in fellowship with other CBFers! All are welcome! Every Frid
@@ -2429,7 +2416,7 @@ SUMMARY:Holy Cross Men's Basketball vs Lehigh - Healthcare Appreciation |
  Kids Cheer Free
 DTSTART:20270213T190000
 DTEND:20270213T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:9a7edab1b4933ffe7c9cad7c593fa5@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Lehigh - Healthcare Appreciatio
  n | Kids Cheer Free Streaming Video: https://www.espn.com/watch/ Tickets: 
@@ -2446,7 +2433,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Ice Hockey at Air Force
 DTSTART:20270213T020000
 DTEND:20270213T045900
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a32ce28fb58a6e25697889ee6429fd@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey at Air Force Streaming Video: http
  s://www.flohockey.tv/live/281909 Tickets: https://goairforcefalcons.evenue
@@ -2461,7 +2448,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse vs Hofstra
 DTSTART:20270213T180000
 DTEND:20270213T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:8f25c407145761fa1397a8820e9e8c@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse vs Hofstra --- Event Details: https:
  //myhc.holycross.edu/rsvp?id=2155635\n\nSource: College of the Holy Cross
@@ -2475,7 +2462,7 @@ SUMMARY:Holy Cross Men's Track & Field at URI Coaches Invitational - Macka
  l Field House
 DTSTART:20270213T140000
 DTEND:20270213T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:06d1a38c591db550247394ae489ec0@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at URI Coaches Invitational - M
  ackal Field House --- Event Details: https://myhc.holycross.edu/rsvp?id=21
@@ -2489,7 +2476,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball at Lehigh
 DTSTART:20270213T050000
 DTEND:20270214T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ce8ff9741fc9f83b1d88d76fd5c498@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball at Lehigh Streaming Video: https
  ://www.espn.com/watch/schedule --- Event Details: https://myhc.holycross.e
@@ -2503,7 +2490,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Ice Hockey vs Connecticut
 DTSTART:20270213T050000
 DTEND:20270214T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:62ac158ef20079b7983398a824160e@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey vs Connecticut --- Event Details
  : https://myhc.holycross.edu/rsvp?id=2153300\n\nSource: College of the Hol
@@ -2518,7 +2505,7 @@ SUMMARY:Holy Cross Women's Track & Field at David Hemery Valentine Invitat
  ional - Boston University Track & Tennis Center
 DTSTART:20270213T140000
 DTEND:20270213T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:55c82940edfebc71fe1a8d32e6c8eb@worcester-colleges
 DESCRIPTION:Holy Cross Women's Track & Field at David Hemery Valentine Inv
  itational - Boston University Track & Tennis Center --- Event Details: htt
@@ -2532,7 +2519,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270213T190000
 DTEND:20270214T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:dcb8c40187b4f0d567058c0f0ef483@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -2546,7 +2533,7 @@ BEGIN:VEVENT
 SUMMARY:HC Goes Unified Basketball
 DTSTART:20270214T160000
 DTEND:20270214T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:0db5050f64cc44ca8f3b305ab1364d@worcester-colleges
 DESCRIPTION:COLLEGE OF THE HOLY CROSS WAIVER AND ASSUMPTION OF RISK Holy C
  ross Goes Unified 2026-2027 Participant\, signed below\, has voluntarily c
@@ -2619,7 +2606,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270214T190000
 DTEND:20270215T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:afc67b242adc29b3f22b5026381b5d@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -2633,7 +2620,7 @@ BEGIN:VEVENT
 SUMMARY:Presidents’ Day: NO CLASSES
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c36eb47cb5d4c9d9f3fdc9508b6b47@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/presidents-day-no-classes-5/
@@ -2645,7 +2632,7 @@ BEGIN:VEVENT
 SUMMARY:Connections Café
 DTSTART:20270216T223000
 DTEND:20270216T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:aaa6b4d17bb493532f1beeda34560f@worcester-colleges
 DESCRIPTION:Coffee? Alone or with a friend? Join us and connect with other
  s. Come as you are! Grab a coffee and snacks\, play some games\, and meet 
@@ -2661,7 +2648,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270216T230000
 DTEND:20270217T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7c948ad33b39dc0b0900f287445980@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -2676,7 +2663,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270216T030000
 DTEND:20270216T031500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:4f7e2a2597841f4f25633bd956c0e8@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155453\n\nSourc
@@ -2691,7 +2678,7 @@ SUMMARY:What is the Appropriate Role of Faith in Public Life? A Dialogue D
  inner Event
 DTSTART:20270216T230000
 DTEND:20270217T003000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:93ffcfb2bb68c9ba2cd829686f049e@worcester-colleges
 DESCRIPTION:What is the appropriate role of faith in public life? The rela
  tionship between law\, faith\, and service raises important questions abou
@@ -2713,7 +2700,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Swimming & Diving at Patriot League Championship
 DTSTART:20270217T220000
 DTEND:20270218T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e429ee49d62ac794caa837a3ec26cd@worcester-colleges
 DESCRIPTION:Holy Cross Men's Swimming & Diving at Patriot League Champions
  hip --- Event Details: https://myhc.holycross.edu/rsvp?id=2152428\n\nSourc
@@ -2727,7 +2714,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball vs Colgate
 DTSTART:20270217T230000
 DTEND:20270218T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7d5ac684f5ead4f01b8533c8b9413e@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball vs Colgate Streaming Video: http
  s://www.espn.com/watch/schedule Tickets: https://tickets.goholycross.com/O
@@ -2743,7 +2730,7 @@ BEGIN:VEVENT
 SUMMARY:VOX Musical Theatre GBM
 DTSTART:20270217T000000
 DTEND:20270217T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:0eb7823df0a4a33c8d1b97f1d233bc@worcester-colleges
 DESCRIPTION:VOX's weekly General Body Meeting! They take place every week 
  on Tuesdays 7pm somewhere in Salisbury! --- Event Details: https://mywpi.w
@@ -2756,7 +2743,7 @@ BEGIN:VEVENT
 SUMMARY:Wachusett Wednesdays 2027!
 DTSTART:20270217T230000
 DTEND:20270218T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:daee2d19038774ece7124f196c96c7@worcester-colleges
 DESCRIPTION:Join Outing Club for an evening of skiing and snowboarding at 
  Wachusett Mountain. --- Event Details: https://mywpi.wpi.edu/rsvp?id=40688
@@ -2769,7 +2756,7 @@ BEGIN:VEVENT
 SUMMARY:Fools on the Hill Pop Up Performance
 DTSTART:20270218T030000
 DTEND:20270218T031500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:326a78dff07f3f5901abff7955da5c@worcester-colleges
 DESCRIPTION:Stop by Hogan for a performance by the Fools on the Hill acape
  lla group! --- Event Details: https://myhc.holycross.edu/rsvp?id=2155446\n
@@ -2783,7 +2770,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball at Colgate
 DTSTART:20270218T000000
 DTEND:20270218T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:fff377c98208f6df74cac54e3ce95e@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball at Colgate Streaming Video: https:
  //www.espn.com/watch/ --- Event Details: https://myhc.holycross.edu/rsvp?i
@@ -2797,7 +2784,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Swimming & Diving at Patriot League Championship
 DTSTART:20270218T150000
 DTEND:20270218T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6581d6552252941a012e3a28096521@worcester-colleges
 DESCRIPTION:Holy Cross Men's Swimming & Diving at Patriot League Champions
  hip --- Event Details: https://myhc.holycross.edu/rsvp?id=2152429\n\nSourc
@@ -2811,7 +2798,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270218T190000
 DTEND:20270219T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3dfad1f130459dbc097f5d33ee0109@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -2825,7 +2812,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270219T150000
 DTEND:20270219T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:704aa6501f390b642852b3482ed6ec@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405408\n
@@ -2838,7 +2825,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Swimming & Diving at Patriot League Championship
 DTSTART:20270219T150000
 DTEND:20270219T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:98a369a9f55fbb1d827de71ce3e88f@worcester-colleges
 DESCRIPTION:Holy Cross Men's Swimming & Diving at Patriot League Champions
  hip --- Event Details: https://myhc.holycross.edu/rsvp?id=2152432\n\nSourc
@@ -2852,7 +2839,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Ice Hockey at Boston College
 DTSTART:20270219T050000
 DTEND:20270220T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:11f78ff6ecc0c6034f85d2580fb44c@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey at Boston College --- Event Deta
  ils: https://myhc.holycross.edu/rsvp?id=2153303\n\nSource: College of the 
@@ -2865,7 +2852,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270219T170000
 DTEND:20270219T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:864a7ef8d7f40c7b1f1444b9a422c0@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -2879,7 +2866,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270219T190000
 DTEND:20270220T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:567576dba193ccc05ed256d3f900e8@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -2893,7 +2880,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270219T220000
 DTEND:20270220T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:97bb9c618500bcacd8975186b8495e@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -2906,7 +2893,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270220T210000
 DTEND:20270220T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a2dbd12175cd78b624700189485038@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -2919,7 +2906,7 @@ BEGIN:VEVENT
 SUMMARY:CASA Fashion Show - Timeless
 DTSTART:20270220T220000
 DTEND:20270221T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:64f02751b129ed984d260b79605eb1@worcester-colleges
 DESCRIPTION:Timeless brings history\, culture\, and tradition together to 
  celebrate the beauty\, resilience\, and enduring legacy of African and Car
@@ -2938,7 +2925,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse vs Fairfield
 DTSTART:20270220T170000
 DTEND:20270220T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a54c506e14ea703118e59bcc71cab3@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse vs Fairfield --- Event Details: http
  s://myhc.holycross.edu/rsvp?id=2155636\n\nSource: College of the Holy Cros
@@ -2951,7 +2938,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Swimming & Diving at Patriot League Championship
 DTSTART:20270220T150000
 DTEND:20270220T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:185732f7cd4619a7bf2d2c4acdcbf1@worcester-colleges
 DESCRIPTION:Holy Cross Men's Swimming & Diving at Patriot League Champions
  hip --- Event Details: https://myhc.holycross.edu/rsvp?id=2152433\n\nSourc
@@ -2966,7 +2953,7 @@ SUMMARY:Holy Cross Men's Track & Field at Brown Invitational - Olney-Margo
  lies Athletic Center
 DTSTART:20270220T150000
 DTEND:20270220T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e9caa9ef2d76d03f8d29a1d551d477@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at Brown Invitational - Olney-M
  argolies Athletic Center --- Event Details: https://myhc.holycross.edu/rsv
@@ -2981,7 +2968,7 @@ SUMMARY:Holy Cross Women's Basketball vs Boston University - Turnpike Trop
  hy
 DTSTART:20270220T190000
 DTEND:20270220T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:79bd196c7e2610c737cb3055f096a3@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball vs Boston University - Turnpike 
  Trophy Streaming Video: https://www.espn.com/watch/schedule Tickets: https
@@ -2998,7 +2985,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Golf at Space Coast Classic - Duran Golf Club
 DTSTART:20270220T050000
 DTEND:20270221T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d1ff513b74a5a086f3052f8e009be9@worcester-colleges
 DESCRIPTION:Holy Cross Women's Golf at Space Coast Classic - Duran Golf Cl
  ub --- Event Details: https://myhc.holycross.edu/rsvp?id=2153814\n\nSource
@@ -3012,7 +2999,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270220T190000
 DTEND:20270221T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:2d3d917e77e27d5efef4dd90733491@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -3026,7 +3013,7 @@ BEGIN:VEVENT
 SUMMARY:Women's Club Basketball Contest
 DTSTART:20270220T160000
 DTEND:20270220T193000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b28ee9f6b4c167eea76e8ed31c7fc4@worcester-colleges
 DESCRIPTION:WPI Women's Club Basketball Vs Umass --- Event Details: https:
  //mywpi.wpi.edu/rsvp?id=406745\n\nSource: Worcester Polytechnic Institute
@@ -3038,7 +3025,7 @@ BEGIN:VEVENT
 SUMMARY:HC Goes Unified Basketball
 DTSTART:20270221T160000
 DTEND:20270221T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c202c1645e1b6f49e876b60133bda5@worcester-colleges
 DESCRIPTION:COLLEGE OF THE HOLY CROSS WAIVER AND ASSUMPTION OF RISK Holy C
  ross Goes Unified 2026-2027 Participant\, signed below\, has voluntarily c
@@ -3111,7 +3098,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball at Boston University - Turnpike Trophy
 DTSTART:20270221T180000
 DTEND:20270221T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b996f2545a39abd880d7b0d7f55201@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball at Boston University - Turnpike Tr
  ophy Streaming Video: https://www.espn.com/watch/ Tickets: https://www.tic
@@ -3127,7 +3114,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270221T190000
 DTEND:20270222T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:727bae4fa79af9958c5d21d1c6dcaf@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -3141,7 +3128,7 @@ BEGIN:VEVENT
 SUMMARY:Connections Café
 DTSTART:20270223T223000
 DTEND:20270223T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5867f361f8011e72baa0a3dec646cc@worcester-colleges
 DESCRIPTION:Coffee? Alone or with a friend? Join us and connect with other
  s. Come as you are! Grab a coffee and snacks\, play some games\, and meet 
@@ -3157,7 +3144,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270223T230000
 DTEND:20270224T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:580f9afc0c0c8c77805b72c6070522@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -3172,7 +3159,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball at Lafayette
 DTSTART:20270223T230000
 DTEND:20270224T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:0fe482469fbd11218c1edc0f4fa504@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball at Lafayette Streaming Video: ht
  tps://www.espn.com/watch/schedule --- Event Details: https://myhc.holycros
@@ -3186,7 +3173,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270223T030000
 DTEND:20270223T031500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:cc75df9d03930c38fb2025d36cf9a0@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155454\n\nSourc
@@ -3200,7 +3187,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270223T223000
 DTEND:20270223T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:16909492b364342b99f98473afdadb@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -3214,7 +3201,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse at Sacred Heart
 DTSTART:20270224T050000
 DTEND:20270225T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e3d85314dcdb12b58a3bc6dca1f6e4@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse at Sacred Heart --- Event Details: h
  ttps://myhc.holycross.edu/rsvp?id=2155637\n\nSource: College of the Holy C
@@ -3227,7 +3214,7 @@ BEGIN:VEVENT
 SUMMARY:Off the Record Pop Up Performance
 DTSTART:20270224T030000
 DTEND:20270224T031500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:59948e82187954e2c50e3ccc34abe5@worcester-colleges
 DESCRIPTION:Stop by Hogan 1st floor for a performance by Off the Record ac
  apella group! --- Event Details: https://myhc.holycross.edu/rsvp?id=215544
@@ -3241,7 +3228,7 @@ BEGIN:VEVENT
 SUMMARY:VOX Musical Theatre GBM
 DTSTART:20270224T000000
 DTEND:20270224T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:be831fc3498ceb76dea1bb4ec8aebf@worcester-colleges
 DESCRIPTION:VOX's weekly General Body Meeting! They take place every week 
  on Tuesdays 7pm somewhere in Salisbury! --- Event Details: https://mywpi.w
@@ -3254,7 +3241,7 @@ BEGIN:VEVENT
 SUMMARY:Wachusett Wednesdays 2027!
 DTSTART:20270224T230000
 DTEND:20270225T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6980cd7c67cf76721142ace9a902d2@worcester-colleges
 DESCRIPTION:Join Outing Club for an evening of skiing and snowboarding at 
  Wachusett Mountain. --- Event Details: https://mywpi.wpi.edu/rsvp?id=40688
@@ -3268,7 +3255,7 @@ SUMMARY:Holy Cross Men's Basketball vs Lafayette - Club Spirit Night prese
  nted by Pepsi
 DTSTART:20270225T000000
 DTEND:20270225T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c4cf048b4a969ddeae1dc954d06667@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Lafayette - Club Spirit Night p
  resented by Pepsi Streaming Video: https://www.espn.com/watch/ Tickets: ht
@@ -3285,7 +3272,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270225T190000
 DTEND:20270226T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ebbbd74cd20f7c29eb06222559b73a@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -3299,7 +3286,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270226T150000
 DTEND:20270226T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:399f99e91997ced4d8e44906b244d9@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405409\n
@@ -3312,7 +3299,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball at American
 DTSTART:20270226T220000
 DTEND:20270227T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:45642d70dbd7eb2d64df7386992f4c@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball at American Streaming Video: htt
  ps://www.espn.com/watch/schedule --- Event Details: https://myhc.holycross
@@ -3326,7 +3313,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270226T170000
 DTEND:20270226T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:193f37db5d4bbe42cfe9e1e1d05f06@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -3340,7 +3327,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270226T190000
 DTEND:20270227T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:47384559e1213ecd7dc3f4c730b422@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -3354,7 +3341,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270226T220000
 DTEND:20270227T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a9c695e28f63617276cddcd898efef@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -3367,7 +3354,7 @@ BEGIN:VEVENT
 SUMMARY:Dance Ensemble February Benefit Show
 DTSTART:20270227T000000
 DTEND:20270227T013000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d9bc791c302d56430751b128ee99ab@worcester-colleges
 DESCRIPTION:Save the date for the Dance Ensemble winter showcase! All tick
  et sales will be donated to a (soon-to-be-chosen) cause. We can't wait to 
@@ -3383,7 +3370,7 @@ SUMMARY:Holy Cross Men's Basketball vs American - Senior Day | Fan Appreci
  ation
 DTSTART:20270227T170000
 DTEND:20270227T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:61bc2984a49697c4e1c0d2c83fbc49@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs American - Senior Day | Fan App
  reciation Streaming Video: https://www.espn.com/watch/ Tickets: https://ti
@@ -3401,7 +3388,7 @@ SUMMARY:Holy Cross Men's Track & Field at Patriot League Indoor Championsh
  ip - Wesley A. Brown Field House
 DTSTART:20270227T140000
 DTEND:20270228T150000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:dfd30ec62a358ee1badf66a2b6e355@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at Patriot League Indoor Champi
  onship - Wesley A. Brown Field House --- Event Details: https://myhc.holyc
@@ -3415,7 +3402,7 @@ BEGIN:VEVENT
 SUMMARY:Men's Club Basketball Game
 DTSTART:20270227T160000
 DTEND:20270227T183000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d6b32ae0dd7ce63e5573c575e45f27@worcester-colleges
 DESCRIPTION:Men's Club Basketball is playing against Holy Cross from 11-1:
  30pm on 2/28/2027 --- Event Details: https://mywpi.wpi.edu/rsvp?id=406746
@@ -3428,7 +3415,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270227T190000
 DTEND:20270228T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e5edad47f6240ac4316bb1d7250d01@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -3442,7 +3429,7 @@ BEGIN:VEVENT
 SUMMARY:HC Goes Unified Basketball
 DTSTART:20270228T160000
 DTEND:20270228T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:2f8e260a71a77453524d4096eea63e@worcester-colleges
 DESCRIPTION:COLLEGE OF THE HOLY CROSS WAIVER AND ASSUMPTION OF RISK Holy C
  ross Goes Unified 2026-2027 Participant\, signed below\, has voluntarily c
@@ -3515,7 +3502,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse at Le Moyne
 DTSTART:20270228T180000
 DTEND:20270228T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e32c4de8fb35829152a2866275a0fb@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse at Le Moyne Streaming Video: http://
  necfrontrow.com/ --- Event Details: https://myhc.holycross.edu/rsvp?id=215
@@ -3529,7 +3516,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270228T190000
 DTEND:20270301T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f00d00ab748dcd10226bb0d84b2564@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -3543,7 +3530,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball vs First Round
 DTSTART:20270301T050000
 DTEND:20270302T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:300f0f07b55ce5b0cfcb8029e13940@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball vs First Round --- Event Details
  : https://myhc.holycross.edu/rsvp?id=2154260\n\nSource: College of the Hol
@@ -3556,7 +3543,7 @@ BEGIN:VEVENT
 SUMMARY:Unity Week 2027
 DTSTART:20270301T180000
 DTEND:20270305T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c6b9daaf1987503b1188f4cbf6bf25@worcester-colleges
 DESCRIPTION:Unity Week recognizes how each individual experiences enhance 
  the greater campus community. --- Event Details: https://myhc.holycross.ed
@@ -3569,7 +3556,7 @@ BEGIN:VEVENT
 SUMMARY:Connections Café
 DTSTART:20270302T223000
 DTEND:20270302T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:54d3f6e85f49ba0ed0f18977d47759@worcester-colleges
 DESCRIPTION:Hot Cocoa? Alone or with a friend? Join us and connect with ot
  hers. Come as you are! Grab hot cocoa and cookies\, play some games\, and 
@@ -3585,7 +3572,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270302T230000
 DTEND:20270303T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:32d4e65e32f5429b729a26508b6e67@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -3600,7 +3587,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball vs First Round
 DTSTART:20270302T050000
 DTEND:20270303T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ee938f77a45d635baaaf2f5c23ff1f@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs First Round Streaming Video: ht
  tps://www.espn.com/watch/ --- Event Details: https://myhc.holycross.edu/rs
@@ -3614,7 +3601,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Ice Hockey vs Atlantic Hockey First Round
 DTSTART:20270302T050000
 DTEND:20270303T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7746e3065e3833f371758a6287093c@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey vs Atlantic Hockey First Round ---
   Event Details: https://myhc.holycross.edu/rsvp?id=2151969\n\nSource: Coll
@@ -3628,7 +3615,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Ice Hockey vs Semifinals
 DTSTART:20270302T050000
 DTEND:20270303T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6c2371aa977618cd987d708ea844ca@worcester-colleges
 DESCRIPTION:Holy Cross Women's Ice Hockey vs Semifinals --- Event Details:
   https://myhc.holycross.edu/rsvp?id=2153306\n\nSource: College of the Holy
@@ -3641,7 +3628,7 @@ BEGIN:VEVENT
 SUMMARY:Last day to make up Incompletes from Fall 2026
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ccb0fbc31f21416cc4e2364599c4f4@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/last-day-to-make-up-incompletes-from-fall-2026/
@@ -3654,7 +3641,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270302T030000
 DTEND:20270302T031500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5334e6699e9646b34619cc4e6e7411@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155455\n\nSourc
@@ -3668,7 +3655,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270302T223000
 DTEND:20270302T233000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:2e502f5b9d9aede0f1cee73047733f@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -3682,7 +3669,7 @@ BEGIN:VEVENT
 SUMMARY:3/3 Green Living Certification Tabling
 DTSTART:20270303T160000
 DTEND:20270303T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6e4fa8507b71a8790d8ccb8b63c880@worcester-colleges
 DESCRIPTION:Join us near Cool Beans for a Green Living Certification tabli
  ng event! Learn how to be more sustainable on campus and get validated for
@@ -3697,7 +3684,7 @@ BEGIN:VEVENT
 SUMMARY:Bagel Wednesday
 DTSTART:20270303T143000
 DTEND:20270303T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f0f565d01021ffba9cf97519a11793@worcester-colleges
 DESCRIPTION:Please join the members of the Chaplains' Office at Campion Ho
  use on the first Wednesday of every month for Bagel Wednesday. Starting at
@@ -3715,7 +3702,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball vs Quarterfinals
 DTSTART:20270303T050000
 DTEND:20270304T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:734c2a99f694e7fc05974c94810294@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball vs Quarterfinals --- Event Detai
  ls: https://myhc.holycross.edu/rsvp?id=2154262\n\nSource: College of the H
@@ -3728,7 +3715,7 @@ BEGIN:VEVENT
 SUMMARY:VOX Musical Theatre GBM
 DTSTART:20270303T000000
 DTEND:20270303T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:4d08a5003d18b33dd3045db8676dc4@worcester-colleges
 DESCRIPTION:VOX's weekly General Body Meeting! They take place every week 
  on Tuesdays 7pm somewhere in Salisbury! --- Event Details: https://mywpi.w
@@ -3741,7 +3728,7 @@ BEGIN:VEVENT
 SUMMARY:Fools on the Hill Pop Up Performance
 DTSTART:20270304T030000
 DTEND:20270304T031500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3103c0e2fa0ecc21e366836bf46dce@worcester-colleges
 DESCRIPTION:Stop by Hogan for a performance by the Fools on the Hill acape
  lla group! --- Event Details: https://myhc.holycross.edu/rsvp?id=2155447\n
@@ -3755,7 +3742,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball vs Quarterfinals
 DTSTART:20270304T050000
 DTEND:20270305T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:4ed35ac17062620bf63be5f784d775@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Quarterfinals Streaming Video: 
  https://www.espn.com/watch/ --- Event Details: https://myhc.holycross.edu/
@@ -3769,7 +3756,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270304T190000
 DTEND:20270305T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3c4fd48e2ee858d5d4b73b1566831c@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -3783,7 +3770,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270305T150000
 DTEND:20270305T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:9612186684ea4c791c3a2f075e2b48@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405410\n
@@ -3796,7 +3783,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270305T170000
 DTEND:20270305T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:512d0232b2ba4ca28d5bb3b97486ad@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -3810,7 +3797,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270306T210000
 DTEND:20270306T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1939cd95dfa836764240bd7e0a31d8@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -3823,7 +3810,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse vs Army West Point
 DTSTART:20270306T180000
 DTEND:20270306T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:25e3eda29d574fe2183cd792739071@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse vs Army West Point --- Event Details
  : https://myhc.holycross.edu/rsvp?id=2155639\n\nSource: College of the Hol
@@ -3836,7 +3823,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Track & Field at New England Indoor Championship
 DTSTART:20270306T140000
 DTEND:20270306T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:affd9b7c1e2e2e53367c4026846775@worcester-colleges
 DESCRIPTION:Holy Cross Men's Track & Field at New England Indoor Champions
  hip --- Event Details: https://myhc.holycross.edu/rsvp?id=2155349\n\nSourc
@@ -3850,7 +3837,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball vs Semifinals
 DTSTART:20270306T050000
 DTEND:20270307T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:118c7058c06079d653860754df50a3@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball vs Semifinals --- Event Details:
   https://myhc.holycross.edu/rsvp?id=2154264\n\nSource: College of the Holy
@@ -3863,7 +3850,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball vs Semifinals
 DTSTART:20270307T050000
 DTEND:20270308T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:23e3346960bd15a35e744d67aa56f5@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Semifinals --- Event Details: h
  ttps://myhc.holycross.edu/rsvp?id=2154265\n\nSource: College of the Holy C
@@ -3876,7 +3863,7 @@ BEGIN:VEVENT
 SUMMARY:Credit Scores and Credit Cards: From Swipe to Score
 DTSTART:20270308T230000
 DTEND:20270309T001500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e072a83b4e8d099992c68de34f2efe@worcester-colleges
 DESCRIPTION:Your credit history can affect much more than your ability to 
  get a credit card. Learn how credit works\, what goes into your credit sco
@@ -3897,7 +3884,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Women's Basketball vs Championship Game
 DTSTART:20270309T220000
 DTEND:20270310T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:236605e2c199ad1747f5b37a203803@worcester-colleges
 DESCRIPTION:Holy Cross Women's Basketball vs Championship Game --- Event D
  etails: https://myhc.holycross.edu/rsvp?id=2154266\n\nSource: College of t
@@ -3910,7 +3897,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Basketball vs Championship Game
 DTSTART:20270311T000000
 DTEND:20270311T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5dc66e5778c231e5485369d27f42ed@worcester-colleges
 DESCRIPTION:Holy Cross Men's Basketball vs Championship Game --- Event Det
  ails: https://myhc.holycross.edu/rsvp?id=2154267\n\nSource: College of the
@@ -3923,7 +3910,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270312T150000
 DTEND:20270312T170000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e2d6991b72d8e61aaab9840ac7e581@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405411\n
@@ -3936,7 +3923,7 @@ BEGIN:VEVENT
 SUMMARY:Last day to declare or change major or minor
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:8e84e78dcd3c51123b2eb0acb92533@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/last-day-to-declare-or-change-major-or-minor-3/
@@ -3949,7 +3936,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse at Colgate
 DTSTART:20270313T050000
 DTEND:20270314T050000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:9af9a899fc0cacb3b60e5573f358cc@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse at Colgate --- Event Details: https:
  //myhc.holycross.edu/rsvp?id=2155640\n\nSource: College of the Holy Cross
@@ -3962,7 +3949,7 @@ BEGIN:VEVENT
 SUMMARY:Spring Break: NO CLASSES
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:2e12c99dc62cc7d767da19821e716f@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/spring-break-no-classes-10/
@@ -3974,7 +3961,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270316T220000
 DTEND:20270316T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:91d41bc3c64c04e0f944f5ce721df7@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -3989,7 +3976,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270316T020000
 DTEND:20270316T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6a47fc9b286bf0d8c22e5fe7369ba8@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155456\n\nSourc
@@ -4003,7 +3990,7 @@ BEGIN:VEVENT
 SUMMARY:Purple Key Society Member Meeting
 DTSTART:20270316T230000
 DTEND:20270316T234500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:41e0b2746ec194d5c49b2793416105@worcester-colleges
 DESCRIPTION:PKS Member Meeting will overview the 100 Days Ball volunteer r
  oles and other ways PKS members can get involved in upcoming events. --- E
@@ -4018,7 +4005,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270316T213000
 DTEND:20270316T223000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:325e8f0fe460cea8d5c6b49efac453@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -4032,7 +4019,7 @@ BEGIN:VEVENT
 SUMMARY:Entropy Show
 DTSTART:20270317T010000
 DTEND:20270317T023000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7f5260db404e111c470545a3cbc602@worcester-colleges
 DESCRIPTION:Come see live comedy! --- Event Details: https://myhc.holycros
  s.edu/rsvp?id=2155406\n\nSource: College of the Holy Cross\nEvent page: ht
@@ -4045,7 +4032,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270318T180000
 DTEND:20270319T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:57b6d8d4785c5ca62cc2afcd1b5426@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -4059,7 +4046,7 @@ BEGIN:VEVENT
 SUMMARY:Class of 2027 100 Days Ball
 DTSTART:20270319T220000
 DTEND:20270320T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:550df8b2faacd9716968bee46060a0@worcester-colleges
 DESCRIPTION:100 Days Ball for the Class of 2027 is Friday\, March 19\, 202
  7. This event is open to members of the Class of 2027. Each member of the 
@@ -4085,7 +4072,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270319T140000
 DTEND:20270319T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a68f34e2f0df9d11d61896e2c65da2@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405412\n
@@ -4098,7 +4085,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270319T160000
 DTEND:20270319T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f7f1a4a0ddc59943e8bf74965b6e95@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -4112,7 +4099,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270319T180000
 DTEND:20270320T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e7447aee741a8f15a7e4be9d1e222a@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -4126,7 +4113,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270319T210000
 DTEND:20270319T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:cbcc266d0988ea6616e4f49d1ea262@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -4139,7 +4126,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270320T200000
 DTEND:20270320T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c9bf65c63c2575000b0f62118596dc@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -4152,7 +4139,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Ice Hockey vs Atlantic Hockey Championship
 DTSTART:20270320T040000
 DTEND:20270321T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:65c12a0ea2e1bf79e86c56184ca8cc@worcester-colleges
 DESCRIPTION:Holy Cross Men's Ice Hockey vs Atlantic Hockey Championship --
  - Event Details: https://myhc.holycross.edu/rsvp?id=2151973\n\nSource: Col
@@ -4166,7 +4153,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse at Lafayette
 DTSTART:20270320T160000
 DTEND:20270320T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:9364cf7f8c56d482567b134323a200@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse at Lafayette --- Event Details: http
  s://myhc.holycross.edu/rsvp?id=2155641\n\nSource: College of the Holy Cros
@@ -4179,7 +4166,7 @@ BEGIN:VEVENT
 SUMMARY:Relay for Life
 DTSTART:20270320T220000
 DTEND:20270321T100000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a1cb94d73ab1fb4867939e76e98f83@worcester-colleges
 DESCRIPTION:Fundraiser for the American Cancer Society Overnight in the re
  c Center. Groups will Make relay teams to walk the track and have space fo
@@ -4195,7 +4182,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270320T180000
 DTEND:20270321T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5d057861b23783227b7c203af51449@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -4210,7 +4197,7 @@ SUMMARY:Holy Cross Men's Golf at UC San Diego Invitational - Torrey Pines
  North Course
 DTSTART:20270321T040000
 DTEND:20270322T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e0e36596e784e1a0944da8f1d0b711@worcester-colleges
 DESCRIPTION:Holy Cross Men's Golf at UC San Diego Invitational - Torrey Pi
  nes North Course --- Event Details: https://myhc.holycross.edu/rsvp?id=215
@@ -4224,7 +4211,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270321T180000
 DTEND:20270322T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:db4e84f06013932272cc5df9e0bf5e@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -4238,7 +4225,7 @@ BEGIN:VEVENT
 SUMMARY:Failure warnings due in the Registrar’s Office
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1b902eb41ea16694fa14e9d298bb4d@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/failure-warnings-due-in-the-registrars-office-6/
@@ -4252,7 +4239,7 @@ SUMMARY:Holy Cross Women's Golf at Kingsmill Intercollegiate - Kingsmill R
  iver Course
 DTSTART:20270322T040000
 DTEND:20270323T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:03c39ea4f26b607a70a4c055f83bb7@worcester-colleges
 DESCRIPTION:Holy Cross Women's Golf at Kingsmill Intercollegiate - Kingsmi
  ll River Course --- Event Details: https://myhc.holycross.edu/rsvp?id=2153
@@ -4266,7 +4253,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270323T220000
 DTEND:20270323T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:83108edf2dc97026b22c0b3bba4cc9@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -4281,7 +4268,7 @@ BEGIN:VEVENT
 SUMMARY:Failure warnings issued to students
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:bad64f22ea79628cd8e56bc68f3bb5@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/failure-warnings-issued-to-students-11/
@@ -4295,7 +4282,7 @@ SUMMARY:Holy Cross Women's Golf at Kingsmill Intercollegiate - Kingsmill R
  iver Course
 DTSTART:20270323T040000
 DTEND:20270324T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:dc51c1c251ae93d571c5646e77ea92@worcester-colleges
 DESCRIPTION:Holy Cross Women's Golf at Kingsmill Intercollegiate - Kingsmi
  ll River Course --- Event Details: https://myhc.holycross.edu/rsvp?id=2153
@@ -4309,7 +4296,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270323T020000
 DTEND:20270323T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:fcc9b594c0878a564ae7b3e48a706d@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155457\n\nSourc
@@ -4323,7 +4310,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270323T213000
 DTEND:20270323T223000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:dec2a71db7b11d77d20b359b05c24a@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -4337,7 +4324,7 @@ BEGIN:VEVENT
 SUMMARY:Off the Record Pop Up Performance
 DTSTART:20270324T020000
 DTEND:20270324T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1ee1ce1c461efc614967729411b46c@worcester-colleges
 DESCRIPTION:Stop by Hogan 1st floor for a performance by Off the Record ac
  apella group! --- Event Details: https://myhc.holycross.edu/rsvp?id=215544
@@ -4351,7 +4338,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270325T180000
 DTEND:20270326T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:bb832d80930648ebf87992e2f3ca48@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -4365,7 +4352,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270326T140000
 DTEND:20270326T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:96a3a8cec009cba16af70e681bd069@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405413\n
@@ -4378,7 +4365,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270326T160000
 DTEND:20270326T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f80ec818613ecccbe21755938dff6d@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -4392,7 +4379,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270326T210000
 DTEND:20270326T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ce74b987c35f68c97e54b2e9a0f6de@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -4405,7 +4392,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse vs Lehigh
 DTSTART:20270327T170000
 DTEND:20270327T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:9582019dc9b9985ac675f983c0a357@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse vs Lehigh --- Event Details: https:/
  /myhc.holycross.edu/rsvp?id=2155642\n\nSource: College of the Holy Cross\n
@@ -4418,7 +4405,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270327T180000
 DTEND:20270328T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:8ea6a0bcafb745bd6816de689459a8@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -4432,7 +4419,7 @@ BEGIN:VEVENT
 SUMMARY:Sader Center
 DTSTART:20270328T180000
 DTEND:20270329T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6f53bf0ad2bebf62aa136bef1144bf@worcester-colleges
 DESCRIPTION:Stop by the Sader Center to rent out board games\, activities
  \, sporting equipment\, art supplies and more! Located on Hogan 1. Free to
@@ -4446,7 +4433,7 @@ BEGIN:VEVENT
 SUMMARY:Advising for Pre-registration
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270410
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:85c52c149b3b446f22f0ec7287847f@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/advising-for-pre-registration-30/
@@ -4459,7 +4446,7 @@ SUMMARY:Holy Cross Men's Golf at Columbia Spring Invitational - Rolling Gr
  een Golf Club
 DTSTART:20270329T040000
 DTEND:20270330T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b35ba763a4e6aa690ea7e241d6d06b@worcester-colleges
 DESCRIPTION:Holy Cross Men's Golf at Columbia Spring Invitational - Rollin
  g Green Golf Club --- Event Details: https://myhc.holycross.edu/rsvp?id=21
@@ -4473,7 +4460,7 @@ BEGIN:VEVENT
 SUMMARY:Wellness Day: Rule Thy Kingdom
 DTSTART:20270329T120000
 DTEND:20270330T030000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:455596b45ae26a56dc194c50ccfbb9@worcester-colleges
 DESCRIPTION:Wellness Days are built into the academic calendar as days to 
  reflect\, relax\, reconnect\, and reenergize as individuals and as a campu
@@ -4491,7 +4478,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270330T220000
 DTEND:20270330T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:59a211906b661e7466ad6f88c65461@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -4506,7 +4493,7 @@ BEGIN:VEVENT
 SUMMARY:Last day to withdraw from courses/university
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d474fc8d2a3e5cf8e1ed1de34c652a@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/last-day-to-withdraw-from-courses-university-6/
@@ -4519,7 +4506,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270330T213000
 DTEND:20270330T223000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:bf3e91c7e65bb484bb4937cb37eb81@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -4533,7 +4520,7 @@ BEGIN:VEVENT
 SUMMARY:Annual Convention NSBE
 DTSTART:20270331T120000
 DTEND:20270405T010000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f9b2d6de4d0c5005d620ee20679cb5@worcester-colleges
 DESCRIPTION:The NSBE Annual Convention brings together thousands of engine
  ering students\, STEM professionals\, and industry leaders from across the
@@ -4553,7 +4540,7 @@ BEGIN:VEVENT
 SUMMARY:Fools on the Hill Pop Up Performance
 DTSTART:20270401T020000
 DTEND:20270401T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1d1466d2b6fa653e952e817595821d@worcester-colleges
 DESCRIPTION:Stop by Hogan for a performance by the Fools on the Hill acape
  lla group! --- Event Details: https://myhc.holycross.edu/rsvp?id=2155448\n
@@ -4567,7 +4554,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270402T140000
 DTEND:20270402T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:58dc77fcd0ef3d2adfcd85c100f9dd@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405414\n
@@ -4580,7 +4567,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270402T160000
 DTEND:20270402T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:810bfceb9c119ce66811cb4b84965f@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -4594,7 +4581,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270402T210000
 DTEND:20270402T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e581d80e1991fd671341ad529d76ea@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -4607,7 +4594,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270403T200000
 DTEND:20270403T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ed9569a666edebdb80aae5c01058b7@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -4620,7 +4607,7 @@ BEGIN:VEVENT
 SUMMARY:Graduate Visit Day Worcester
 DTSTART:20270403T090000
 DTEND:20270403T120000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:07938c7b6ca679c4675d35fa87094f@worcester-colleges
 DESCRIPTION:Discover what makes MCPHS\, New England’s premier healthcare
   university\, a destination for aspiring healthcare professionals. During 
@@ -4639,7 +4626,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse at Loyola (Md.)
 DTSTART:20270403T040000
 DTEND:20270404T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ba4094622a669543a5cea5fae3c634@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse at Loyola (Md.) --- Event Details: h
  ttps://myhc.holycross.edu/rsvp?id=2155643\n\nSource: College of the Holy C
@@ -4652,7 +4639,7 @@ BEGIN:VEVENT
 SUMMARY:4/4 Neighborhood Clean Up
 DTSTART:20270404T143000
 DTEND:20270404T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1dadc9a2e07b378b5331ed94e9f3ec@worcester-colleges
 DESCRIPTION:Join us for a fun spring activity and support your larger Worc
  ester community by Caring for Our Common Home! Trash cleanups will involve
@@ -4671,7 +4658,7 @@ BEGIN:VEVENT
 SUMMARY:Last day to elect Pass/Fail status
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:51a1378194a270b69a07cbccac8c04@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/last-day-to-elect-pass-fail-status-3/
@@ -4683,7 +4670,7 @@ BEGIN:VEVENT
 SUMMARY:Wellness Week 2027
 DTSTART:20270405T170000
 DTEND:20270409T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c515aeecdb233b0e4988f93f0e3100@worcester-colleges
 DESCRIPTION:Wellness Week promotes students’ mental\, emotional\, and ph
  ysical well-being\, encourages conversations to foster a community that su
@@ -4698,7 +4685,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270406T220000
 DTEND:20270406T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:86d989b06c51381d3feab43a253626@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -4712,7 +4699,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270406T020000
 DTEND:20270406T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:dc20d08bc2100e8d4dbfd3d078acd2@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155458\n\nSourc
@@ -4726,7 +4713,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270406T213000
 DTEND:20270406T223000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:98c02580ed8cf58486f06b38a3e596@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -4740,7 +4727,7 @@ BEGIN:VEVENT
 SUMMARY:Bagel Wednesday
 DTSTART:20270407T133000
 DTEND:20270407T150000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:16992d2ed4bcd7390698235cfb3ea4@worcester-colleges
 DESCRIPTION:Please join the members of the Chaplains' Office at Campion Ho
  use on the first Wednesday of every month for Bagel Wednesday. Starting at
@@ -4758,7 +4745,7 @@ BEGIN:VEVENT
 SUMMARY:Off the Record Pop Up Performance
 DTSTART:20270407T020000
 DTEND:20270407T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:4a29bfcd4a9277c490e5862364d5a7@worcester-colleges
 DESCRIPTION:Stop by Hogan 1st floor for a performance by Off the Record ac
  apella group! --- Event Details: https://myhc.holycross.edu/rsvp?id=215544
@@ -4772,7 +4759,7 @@ BEGIN:VEVENT
 SUMMARY:CAB's Annual Battle of the Bands
 DTSTART:20270409T230000
 DTEND:20270410T023000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:80e73fb783981a85e6c1ff11c977db@worcester-colleges
 DESCRIPTION:More details to come! --- Event Details: https://myhc.holycros
  s.edu/rsvp?id=2151921\n\nSource: College of the Holy Cross\nEvent page: ht
@@ -4785,7 +4772,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270409T140000
 DTEND:20270409T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:851b678b8424fe7468e7a507a5432c@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405415\n
@@ -4798,7 +4785,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270409T160000
 DTEND:20270409T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1936fadff000081478fc2be9d3279d@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -4812,7 +4799,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270409T210000
 DTEND:20270409T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ce8a585172ad5a12df6b5a2f9b08bd@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -4825,7 +4812,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse vs Navy
 DTSTART:20270410T170000
 DTEND:20270410T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a27b1d17588b205cb2c169cfc840b1@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse vs Navy --- Event Details: https://m
  yhc.holycross.edu/rsvp?id=2155644\n\nSource: College of the Holy Cross\nEv
@@ -4838,7 +4825,7 @@ BEGIN:VEVENT
 SUMMARY:4/11 Neighborhood Clean Up
 DTSTART:20270411T143000
 DTEND:20270411T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:45c0b033100a739b3c432e643ee865@worcester-colleges
 DESCRIPTION:Join us for a fun spring activity and support your larger Worc
  ester community by Caring for Our Common Home! Trash cleanups will involve
@@ -4858,7 +4845,7 @@ SUMMARY:Holy Cross Men's Golf at Abarta Coca-Cola Collegiate Invitational
  - Northampton Country Club
 DTSTART:20270411T040000
 DTEND:20270412T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7dbc2721e6064b4e224e7c9420d161@worcester-colleges
 DESCRIPTION:Holy Cross Men's Golf at Abarta Coca-Cola Collegiate Invitatio
  nal - Northampton Country Club --- Event Details: https://myhc.holycross.e
@@ -4873,7 +4860,7 @@ SUMMARY:Holy Cross Men's Golf at Abarta Coca-Cola Collegiate Invitational
  - Northampton Country Club
 DTSTART:20270412T040000
 DTEND:20270413T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d83231e7c278d6ecc9542d73af8010@worcester-colleges
 DESCRIPTION:Holy Cross Men's Golf at Abarta Coca-Cola Collegiate Invitatio
  nal - Northampton Country Club --- Event Details: https://myhc.holycross.e
@@ -4888,7 +4875,7 @@ SUMMARY:Holy Cross Women's Golf at Lehigh Spring Spectacular - Moselem Spr
  ings Golf Club
 DTSTART:20270412T040000
 DTEND:20270413T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:84754a9156013e205c2c36ab6995a0@worcester-colleges
 DESCRIPTION:Holy Cross Women's Golf at Lehigh Spring Spectacular - Moselem
   Springs Golf Club --- Event Details: https://myhc.holycross.edu/rsvp?id=2
@@ -4902,7 +4889,7 @@ BEGIN:VEVENT
 SUMMARY:Pre-registration for Fall 2027
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270417
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d4f1b40e90468e6d61245ac73f170a@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/pre-registration-for-fall-2027/
@@ -4914,7 +4901,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270413T220000
 DTEND:20270413T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:22c8b40ad05c9abb14c13a2bd28ade@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -4930,7 +4917,7 @@ SUMMARY:Holy Cross Women's Golf at Lehigh Spring Spectacular - Moselem Spr
  ings Golf Club
 DTSTART:20270413T040000
 DTEND:20270414T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a014751acbb55e720a8c3cd645d745@worcester-colleges
 DESCRIPTION:Holy Cross Women's Golf at Lehigh Spring Spectacular - Moselem
   Springs Golf Club --- Event Details: https://myhc.holycross.edu/rsvp?id=2
@@ -4944,7 +4931,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270413T020000
 DTEND:20270413T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e6a6bdb29a4cc6976adefbd0071e10@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155459\n\nSourc
@@ -4958,7 +4945,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270413T213000
 DTEND:20270413T223000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:65fe7ff34bc3992d36aea6beafd7b9@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -4972,7 +4959,7 @@ BEGIN:VEVENT
 SUMMARY:4/14 Green Living Certification Tabling
 DTSTART:20270414T160000
 DTEND:20270414T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7951603bd0c46d03f57946f7abf98d@worcester-colleges
 DESCRIPTION:Join us near Cool Beans for a Green Living Certification tabli
  ng event! Learn how to be more sustainable on campus and get validated for
@@ -4988,7 +4975,7 @@ BEGIN:VEVENT
 SUMMARY:Fools on the Hill Pop Up Performance
 DTSTART:20270415T020000
 DTEND:20270415T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f70de82011e5544faa4cb653733ae2@worcester-colleges
 DESCRIPTION:Stop by Hogan for a performance by the Fools on the Hill acape
  lla group! --- Event Details: https://myhc.holycross.edu/rsvp?id=2155449\n
@@ -5002,7 +4989,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270416T140000
 DTEND:20270416T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:d90b0e6e914aa352715d07e18a164a@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405416\n
@@ -5015,7 +5002,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270416T210000
 DTEND:20270416T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7469c8b8129e9a3fadf5478ef82086@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -5028,7 +5015,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270417T200000
 DTEND:20270417T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:cc2453d8be754fd93b322278ccee31@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -5041,7 +5028,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse at Monmouth
 DTSTART:20270417T160000
 DTEND:20270417T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:090c33026b40d9c031b4877dc775df@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse at Monmouth Streaming Video: https:/
  /go.flocollege.com/teams/caa-monmouth?utm_medium=partner&utm_source=multip
@@ -5056,7 +5043,7 @@ BEGIN:VEVENT
 SUMMARY:4/18 Neighborhood Clean Up with Eco-Action
 DTSTART:20270418T143000
 DTEND:20270418T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:afd058667d5d7df8740a6af22d03f0@worcester-colleges
 DESCRIPTION:Join us for a fun spring activity and support your larger Worc
  ester community by Caring for Our Common Home! Trash cleanups will involve
@@ -5075,7 +5062,7 @@ BEGIN:VEVENT
 SUMMARY:4/18 Neighborhood Clean Up with Office of Sustainability
 DTSTART:20270418T143000
 DTEND:20270418T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6f668515c4938d38f60bcf197be2ac@worcester-colleges
 DESCRIPTION:Join us for a fun spring activity and support your larger Worc
  ester community by Caring for Our Common Home! Trash cleanups will involve
@@ -5095,7 +5082,7 @@ BEGIN:VEVENT
 SUMMARY:Patriots’ Day: NO CLASSES
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:57237ba6e5ef2efa4b1e571b4f423d@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/patriots-day-no-classes-5/
@@ -5107,7 +5094,7 @@ BEGIN:VEVENT
 SUMMARY:Purple Goes Green Week 2027
 DTSTART:20270419T130000
 DTEND:20270423T220000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5c4a8e88543508066526b56ca61719@worcester-colleges
 DESCRIPTION:Purple Goes Green Week invites our community to reflect on our
   environment\, celebrate and promote sustainable practices in everyday lif
@@ -5122,7 +5109,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270420T220000
 DTEND:20270420T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:287966d0413d4c6c227923773d5236@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -5137,7 +5124,7 @@ BEGIN:VEVENT
 SUMMARY:Hold for Purple Goes Green Week Dialogue Dinner
 DTSTART:20270420T213000
 DTEND:20270420T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:221e9c47a7e23aa44605fda00f1ae3@worcester-colleges
 DESCRIPTION:Please save the date for the Purple Goes Green Week Dialogue D
  inner. More details to follow. Pre-registration is required via this myHC 
@@ -5152,7 +5139,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270420T020000
 DTEND:20270420T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e85db777e4d0dffca06ed5246f8dfb@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155460\n\nSourc
@@ -5166,7 +5153,7 @@ BEGIN:VEVENT
 SUMMARY:Entropy Show
 DTSTART:20270421T010000
 DTEND:20270421T023000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:afdfa387ea38228572a1cb3133f801@worcester-colleges
 DESCRIPTION:Come see live comedy! --- Event Details: https://myhc.holycros
  s.edu/rsvp?id=2155407\n\nSource: College of the Holy Cross\nEvent page: ht
@@ -5179,7 +5166,7 @@ BEGIN:VEVENT
 SUMMARY:Off the Record Pop Up Performance
 DTSTART:20270421T020000
 DTEND:20270421T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:b41751c6f18c6b5ba400c778ebcd8e@worcester-colleges
 DESCRIPTION:Stop by Hogan 1st floor for a performance by Off the Record ac
  apella group! --- Event Details: https://myhc.holycross.edu/rsvp?id=215544
@@ -5193,7 +5180,7 @@ BEGIN:VEVENT
 SUMMARY:Green Fair
 DTSTART:20270422T160000
 DTEND:20270422T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e970d08082a76ce3c0e325b2081b90@worcester-colleges
 DESCRIPTION:Join us on the Hoval for the annual Green Fair during Purple G
  oes Green Week! --- Event Details: https://myhc.holycross.edu/rsvp?id=2155
@@ -5206,7 +5193,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270423T140000
 DTEND:20270423T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:0867dc70307a3b85a59b47a9c79ea9@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405417\n
@@ -5220,7 +5207,7 @@ SUMMARY:Holy Cross Women's Golf at Patriot League Championship - Bucknell
  Golf Club
 DTSTART:20270423T040000
 DTEND:20270424T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:bb7414d46ce39ad754841246b6e9c7@worcester-colleges
 DESCRIPTION:Holy Cross Women's Golf at Patriot League Championship - Buckn
  ell Golf Club --- Event Details: https://myhc.holycross.edu/rsvp?id=215383
@@ -5234,7 +5221,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270423T160000
 DTEND:20270423T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6aae0c77b3b75725b5f367963c5e52@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -5248,7 +5235,7 @@ BEGIN:VEVENT
 SUMMARY:Purple Pride Day 2027
 DTSTART:20270423T120000
 DTEND:20270424T000000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:0ea88fb509482bfd63417f0745185a@worcester-colleges
 DESCRIPTION:Purple Pride Day is an annual event to celebrate the community
   here at Holy Cross! There will be events all day long\, so stay tuned for
@@ -5263,7 +5250,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270423T210000
 DTEND:20270423T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:acfdb57055b9fa2dc27f5db7bcc0f9@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -5276,7 +5263,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse vs Bucknell
 DTSTART:20270424T170000
 DTEND:20270424T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7d7929ab64d82dbe40622ec95e7152@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse vs Bucknell --- Event Details: https
  ://myhc.holycross.edu/rsvp?id=2155646\n\nSource: College of the Holy Cross
@@ -5290,7 +5277,7 @@ SUMMARY:Holy Cross Women's Golf at Patriot League Championship - Bucknell
  Golf Club
 DTSTART:20270424T040000
 DTEND:20270425T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7ab5f623b36d697098910fa8b861f4@worcester-colleges
 DESCRIPTION:Holy Cross Women's Golf at Patriot League Championship - Buckn
  ell Golf Club --- Event Details: https://myhc.holycross.edu/rsvp?id=215383
@@ -5304,7 +5291,7 @@ BEGIN:VEVENT
 SUMMARY:4/25 Neighborhood Clean Up
 DTSTART:20270425T143000
 DTEND:20270425T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e0a7d36387566fca5d2c8d8f90aec9@worcester-colleges
 DESCRIPTION:Join us for a fun spring activity and support your larger Worc
  ester community by Caring for Our Common Home! Trash cleanups will involve
@@ -5323,7 +5310,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270427T220000
 DTEND:20270427T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6ec900ec0fd8a107eb45eacb9cb817@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -5338,7 +5325,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270427T020000
 DTEND:20270427T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:9beeacdb8c7f1e2e8b575c88fcc4e0@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155461\n\nSourc
@@ -5352,7 +5339,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270427T213000
 DTEND:20270427T223000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:9efce48340e153aaffccd84990c36d@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -5366,7 +5353,7 @@ BEGIN:VEVENT
 SUMMARY:Fools on the Hill Pop Up Performance
 DTSTART:20270429T020000
 DTEND:20270429T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:f5fbc4bb2a94ae7f8eaba7b546edb3@worcester-colleges
 DESCRIPTION:Stop by Hogan for a performance by the Fools on the Hill acape
  lla group! --- Event Details: https://myhc.holycross.edu/rsvp?id=2155450\n
@@ -5380,7 +5367,7 @@ BEGIN:VEVENT
 SUMMARY:Student evaluation of faculty due
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ef61c9548627295e1dcafc34df165c@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/student-evaluation-of-faculty-due-4/
@@ -5392,7 +5379,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270430T140000
 DTEND:20270430T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ae452b3214777b5633d83bf14141c9@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405418\n
@@ -5405,7 +5392,7 @@ BEGIN:VEVENT
 SUMMARY:HCF1RST End of Year Celebration
 DTSTART:20270430T200000
 DTEND:20270430T213000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:262d5683828412fd122e05773895f6@worcester-colleges
 DESCRIPTION:Join HCF1RST on celebrating a great year!! --- Event Details: 
  https://myhc.holycross.edu/rsvp?id=2155378\n\nSource: College of the Holy 
@@ -5419,7 +5406,7 @@ SUMMARY:Holy Cross Men's Golf at Patriot League Championship - Seven Oaks
  Golf Club
 DTSTART:20270430T040000
 DTEND:20270501T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3aca1e8496571848c99152b8206374@worcester-colleges
 DESCRIPTION:Holy Cross Men's Golf at Patriot League Championship - Seven O
  aks Golf Club --- Event Details: https://myhc.holycross.edu/rsvp?id=215384
@@ -5433,7 +5420,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse at Boston University
 DTSTART:20270430T040000
 DTEND:20270501T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:e29d26495db20806b7d3042646cf6d@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse at Boston University --- Event Detai
  ls: https://myhc.holycross.edu/rsvp?id=2155647\n\nSource: College of the H
@@ -5446,7 +5433,7 @@ BEGIN:VEVENT
 SUMMARY:Milk & Cookies
 DTSTART:20270430T160000
 DTEND:20270430T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3c1e7f6a9cf9a383f8bd530798dff5@worcester-colleges
 DESCRIPTION:Join ODIME on Fridays from 12:00-2:00pm in OASIS House (20 Sch
  ussler Rd.) for milk & freshly baked cookies! Contact ODIME at diversity@w
@@ -5460,7 +5447,7 @@ BEGIN:VEVENT
 SUMMARY:Video Game Orchestra Rehearsal
 DTSTART:20270430T210000
 DTEND:20270430T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:8fb246ec07eea1e51d3a73f5d2e2b8@worcester-colleges
 DESCRIPTION:Our weekly rehearsals! All instruments are welcome\, so come j
  oin us and play some fun music from a variety of beloved video games! --- 
@@ -5473,7 +5460,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270501T200000
 DTEND:20270501T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c4dcaed8fe53ad7686a1eb3650589a@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -5486,7 +5473,7 @@ BEGIN:VEVENT
 SUMMARY:5/2 Neighborhood Clean Up
 DTSTART:20270502T143000
 DTEND:20270502T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:fc5294db3bb2cff2ba4acc1276af09@worcester-colleges
 DESCRIPTION:Join us for a fun spring activity and support your larger Worc
  ester community by Caring for Our Common Home! Trash cleanups will involve
@@ -5506,7 +5493,7 @@ SUMMARY:Holy Cross Men's Golf at Patriot League Championship - Seven Oaks
  Golf Club
 DTSTART:20270502T040000
 DTEND:20270503T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:cbe29843c7e3e3843b9cefb9c4cc95@worcester-colleges
 DESCRIPTION:Holy Cross Men's Golf at Patriot League Championship - Seven O
  aks Golf Club --- Event Details: https://myhc.holycross.edu/rsvp?id=215384
@@ -5520,7 +5507,7 @@ BEGIN:VEVENT
 SUMMARY:All classes end
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6aa28ef93bd725f8ae95350f83e7b7@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/all-classes-end-11/
@@ -5532,7 +5519,7 @@ BEGIN:VEVENT
 SUMMARY:DREAM Meeting!♿🌟
 DTSTART:20270504T220000
 DTEND:20270504T230000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:268e5caa7ac5b1ae9a899ef9045915@worcester-colleges
 DESCRIPTION:You're invited to join Disability Rights\, Education\, Activis
  m\, and Mentoring (DREAM)'s Tuesday meetings! Stay connected with DREAM vi
@@ -5547,7 +5534,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse vs First Round
 DTSTART:20270504T040000
 DTEND:20270505T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1d0aa1f3624aa2063c3862f1b4f0b0@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse vs First Round --- Event Details: ht
  tps://myhc.holycross.edu/rsvp?id=2155648\n\nSource: College of the Holy Cr
@@ -5560,7 +5547,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270504T020000
 DTEND:20270504T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:3397e4d9c2fb184450fcf38f954bd5@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155462\n\nSourc
@@ -5574,7 +5561,7 @@ BEGIN:VEVENT
 SUMMARY:Reading Day
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:61c3a4d3e03bc43f09907174358b8a@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/reading-day-11/
@@ -5586,7 +5573,7 @@ BEGIN:VEVENT
 SUMMARY:Save the Date: Faculty Day 2027
 DTSTART:20270504T083000
 DTEND:20270504T163000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:27feb4c5c463259e55a5c1cc8feea8@worcester-colleges
 DESCRIPTION:Mark Your Calendar! -- MCPHS Faculty Day 2027 We are looking f
  orward to our annual MCPHS – Faculty Day that will be held on Tuesday\, 
@@ -5603,7 +5590,7 @@ BEGIN:VEVENT
 SUMMARY:SPEECH Peer Educator Weekly Meeting
 DTSTART:20270504T213000
 DTEND:20270504T223000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:38c4884efc855b02fa49158bc1ad11@worcester-colleges
 DESCRIPTION:SPEECH peer educator weekly meeting for training and event pla
  nning during the spring 2027 semester. --- Event Details: https://myhc.hol
@@ -5617,7 +5604,7 @@ BEGIN:VEVENT
 SUMMARY:Bagel Wednesday
 DTSTART:20270505T133000
 DTEND:20270505T150000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6d53221a524ea0723bf8ea91728810@worcester-colleges
 DESCRIPTION:Please join the members of the Chaplains' Office at Campion Ho
  use on the first Wednesday of every month for Bagel Wednesday. Starting at
@@ -5635,7 +5622,7 @@ BEGIN:VEVENT
 SUMMARY:Off the Record Pop Up Performance
 DTSTART:20270505T020000
 DTEND:20270505T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:1ea56d56dad38fe8baeaa29f15a6cd@worcester-colleges
 DESCRIPTION:Stop by Hogan 1st floor for a performance by Off the Record ac
  apella group! --- Event Details: https://myhc.holycross.edu/rsvp?id=215544
@@ -5649,7 +5636,7 @@ BEGIN:VEVENT
 SUMMARY:Professional Development Day
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:2985b84c84e0fa1009897a77c739ee@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/professional-development-day-10/
@@ -5661,7 +5648,7 @@ BEGIN:VEVENT
 SUMMARY:Final Exams
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270515
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:977c4ec6aa3bb2154089a09ec22d30@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/final-exams-26/
@@ -5673,7 +5660,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270507T140000
 DTEND:20270507T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:6fd1a966af3b3c6d0646e351033c90@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405419\n
@@ -5686,7 +5673,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse vs Semifinal Round
 DTSTART:20270507T040000
 DTEND:20270508T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:7471ad63479459471e3cc4719f68d5@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse vs Semifinal Round --- Event Details
  : https://myhc.holycross.edu/rsvp?id=2155649\n\nSource: College of the Hol
@@ -5699,7 +5686,7 @@ BEGIN:VEVENT
 SUMMARY:Spring Concert 2027
 DTSTART:20270507T220000
 DTEND:20270508T020000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:bc7ff5b4594fdaf91ec4550c67435d@worcester-colleges
 DESCRIPTION:More details to come! --- Event Details: https://myhc.holycros
  s.edu/rsvp?id=2151922\n\nSource: College of the Holy Cross\nEvent page: ht
@@ -5712,7 +5699,7 @@ BEGIN:VEVENT
 SUMMARY:Holy Cross Men's Lacrosse vs Championship Game
 DTSTART:20270509T040000
 DTEND:20270510T040000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:94178b71cd91f916ef8a5dbb77f982@worcester-colleges
 DESCRIPTION:Holy Cross Men's Lacrosse vs Championship Game --- Event Detai
  ls: https://myhc.holycross.edu/rsvp?id=2155650\n\nSource: College of the H
@@ -5725,7 +5712,7 @@ BEGIN:VEVENT
 SUMMARY:Manic Monday with The Delilahs!
 DTSTART:20270511T020000
 DTEND:20270511T021500
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:aeffe3cd2a23b30d02e75171aedcfd@worcester-colleges
 DESCRIPTION:Join the Delilahs in Hogan for their weekly Acapella Performan
  ce. --- Event Details: https://myhc.holycross.edu/rsvp?id=2155463\n\nSourc
@@ -5739,7 +5726,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270514T140000
 DTEND:20270514T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:bbfea62f69b5c1ee4adf9105dc67d7@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405420\n
@@ -5752,7 +5739,7 @@ BEGIN:VEVENT
 SUMMARY:End of Semester
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:964afa53aea0fc2a65484c63268383@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/end-of-semester-3/
@@ -5764,7 +5751,7 @@ BEGIN:VEVENT
 SUMMARY:Graduate Commencement
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:a3cf8b7295f61c048a2f1f318a0bf9@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/graduate-commencement-5/
@@ -5776,7 +5763,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270515T200000
 DTEND:20270515T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5efbb3bec45d7f617eea4f7f9bbbe9@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -5789,7 +5776,7 @@ BEGIN:VEVENT
 SUMMARY:The Baccalaureate Mass | Class of 2027
 DTSTART:20270515T170000
 DTEND:20270515T190000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:339d99efbb3d14527bec016e36508f@worcester-colleges
 DESCRIPTION:The Baccalaureate Mass will be Saturday\, May 15\, 2027\, at 5
  :00 p.m.\, in the Plourde Center on the Assumption University Campus. All 
@@ -5806,7 +5793,7 @@ BEGIN:VEVENT
 SUMMARY:Undergraduate Commencement
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:739e4cf438c0fdaccaa210aaf68f85@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/undergraduate-commencement-5/
@@ -5818,7 +5805,7 @@ BEGIN:VEVENT
 SUMMARY:The Undergraduate Commencement Ceremony | Class of 2027
 DTSTART:20270516T090000
 DTEND:20270516T130000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:5bf3c7f789bfa003071e475d4b7d62@worcester-colleges
 DESCRIPTION:The Undergraduate Commencement Ceremony will be held at the DC
  U Center\, 50 Foster Street\, Worcester\, at 10 a.m. on Sunday\, May 16\, 
@@ -5833,7 +5820,7 @@ BEGIN:VEVENT
 SUMMARY:The Graduate School Commencement Exercises | Class of 2027
 DTSTART:20270519T160000
 DTEND:20270519T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:97d9e975d77952091997a5ada944a6@worcester-colleges
 DESCRIPTION:Graduate School Commencement Exercises will be held on Wednesd
  ay\, May 19\, 2027\, in the Plourde Recreation Center at Assumption Univer
@@ -5849,7 +5836,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270521T140000
 DTEND:20270521T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:47da9639f61d2fffc63c6c81978f49@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405421\n
@@ -5862,7 +5849,7 @@ BEGIN:VEVENT
 SUMMARY:Final Grades for Spring 2027 due in the Registrar’s Office
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:c9232ef6b00a8ebf8bc38f1e270371@worcester-colleges
 DESCRIPTION:Source: Worcester State University\nEvent page: https://www.wo
  rcester.edu/event/final-grades-for-spring-2027-due-in-the-registrars-offic
@@ -5876,7 +5863,7 @@ BEGIN:VEVENT
 SUMMARY:Senior Week - Class of 2027
 DTSTART:20270523T170000
 DTEND:20270526T180000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ab3a839b7a42931aadaf4a9eac5265@worcester-colleges
 DESCRIPTION:Senior Week for the Class of 2027. Details about events will b
  e shared in the spring semester. --- Event Details: https://myhc.holycross
@@ -5889,7 +5876,7 @@ BEGIN:VEVENT
 SUMMARY:El Buen Samaritano - Food Pantry Volunteers
 DTSTART:20270528T140000
 DTEND:20270528T160000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:91312fdbcb284764931d9be3acd3b6@worcester-colleges
 DESCRIPTION:Volunteers needed on Fridays from 10 am - 12 pm to set up and 
  distribute food. --- Event Details: https://mywpi.wpi.edu/rsvp?id=405422\n
@@ -5902,7 +5889,7 @@ BEGIN:VEVENT
 SUMMARY:AGSA EXECUTIVE MEETING
 DTSTART:20270529T200000
 DTEND:20270529T210000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:ba84ae67360d9e4e33fc3279d87cf8@worcester-colleges
 DESCRIPTION:This is a biweekly meeting for the Executive Board to discuss 
  the plans\, growth\, and process of the Association --- Event Details: htt
@@ -5915,7 +5902,7 @@ BEGIN:VEVENT
 SUMMARY:CAB Poster Sale HOLD
 DTSTART:20270830T130000
 DTEND:20270902T200000
-DTSTAMP:20261225T180643Z
+DTSTAMP:20261226T170842Z
 UID:af1763b79d8a38f6f8dc09b5ff901d@worcester-colleges
 DESCRIPTION:Hold for CAB's annual poster sale! --- Event Details: https://
  myhc.holycross.edu/rsvp?id=2155205\n\nSource: College of the Holy Cross\nE
